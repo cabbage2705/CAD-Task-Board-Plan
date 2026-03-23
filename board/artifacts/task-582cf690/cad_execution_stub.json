@@ -1,0 +1,15 @@
+{
+  "task_id": "task-582cf690",
+  "execution_mode": "mock_stub",
+  "status": "READY_FOR_REAL_CAD",
+  "generated_at": "2026-03-21T08:07:24.071489+00:00",
+  "next_milestone_contract": {
+    "expected_adapter": "solidworks_or_other_cad_backend",
+    "input_spec": "spec.json",
+    "expected_outputs": [
+      "native_cad_file",
+      "exported_geometry",
+      "metadata"
+    ]
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "schema_version": "cad_runner_input_v2",
+  "mechanism_type": "slider_crank_with_gear_train",
+  "command_arguments": {
+    "mechanism_type": "slider_crank_with_gear_train",
+    "output": "C:\\Users\\Windows 11 Home\\Desktop\\New folder\\board\\artifacts\\slider_crank_gear_runtime_verification_inputjson\\crank_disk.sldprt",
+    "assembly_output": "C:\\Users\\Windows 11 Home\\Desktop\\New folder\\board\\artifacts\\slider_crank_gear_runtime_verification_inputjson\\slider_crank_gear_train_assembly.sldasm",
+    "step_output": "C:\\Users\\Windows 11 Home\\Desktop\\New folder\\board\\artifacts\\slider_crank_gear_runtime_verification_inputjson\\assembly.step",
+    "rod_output": "C:\\Users\\Windows 11 Home\\Desktop\\New folder\\board\\artifacts\\slider_crank_gear_runtime_verification_inputjson\\connecting_rod.sldprt",
+    "slider_output": "C:\\Users\\Windows 11 Home\\Desktop\\New folder\\board\\artifacts\\slider_crank_gear_runtime_verification_inputjson\\slider_block.sldprt",
+    "driver_output": "C:\\Users\\Windows 11 Home\\Desktop\\New folder\\board\\artifacts\\slider_crank_gear_runtime_verification_inputjson\\driver_gear.sldprt",
+    "idler_output": "C:\\Users\\Windows 11 Home\\Desktop\\New folder\\board\\artifacts\\slider_crank_gear_runtime_verification_inputjson\\idler_gear.sldprt",
+    "driven_output": "C:\\Users\\Windows 11 Home\\Desktop\\New folder\\board\\artifacts\\slider_crank_gear_runtime_verification_inputjson\\output_gear.sldprt",
+    "crank_radius_mm": 40.0,
+    "crank_thickness_mm": 12.0,
+    "bore_diameter_mm": 8.0,
+    "pin_diameter_mm": 12.0,
+    "rod_length_mm": 140.0,
+    "rod_width_mm": 24.0,
+    "rod_thickness_mm": 12.0,
+    "big_end_diameter_mm": 24.0,
+    "small_end_diameter_mm": 18.0,
+    "slider_length_mm": 70.0,
+    "slider_width_mm": 45.0,
+    "slider_thickness_mm": 24.0,
+    "slider_hole_diameter_mm": 12.0,
+    "driver_pitch_diameter_mm": 90.0,
+    "driver_thickness_mm": 12.0,
+    "driver_bore_diameter_mm": 12.0,
+    "driver_tooth_count": 30.0,
+    "idler_pitch_diameter_mm": 60.0,
+    "idler_thickness_mm": 12.0,
+    "idler_bore_diameter_mm": 10.0,
+    "idler_tooth_count": 20.0,
+    "driven_pitch_diameter_mm": 120.0,
+    "driven_thickness_mm": 14.0,
+    "driven_bore_diameter_mm": 14.0,
+    "driven_tooth_count": 40.0,
+    "driver_idler_center_distance_mm": 75.0,
+    "idler_driven_center_distance_mm": 90.0,
+    "mate_strategy": "basic_alignment"
+  },
+  "cad_parameters": {
+    "mechanism": {
+      "mechanism_type": "slider_crank_with_gear_train"
+    },
+    "crank_disk": {
+      "part_name": "crank_disk",
+      "crank_radius_mm": 40.0,
+      "crank_thickness_mm": 12.0,
+      "bore_diameter_mm": 8.0,
+      "pin_diameter_mm": 12.0
+    },
+    "connecting_rod": {
+      "part_name": "connecting_rod",
+      "rod_length_mm": 140.0,
+      "rod_width_mm": 24.0,
+      "rod_thickness_mm": 12.0,
+      "big_end_diameter_mm": 24.0,
+      "small_end_diameter_mm": 18.0
+    },
+    "slider_block": {
+      "part_name": "slider_block",
+      "slider_length_mm": 70.0,
+      "slider_width_mm": 45.0,
+      "slider_thickness_mm": 24.0,
+      "pin_hole_diameter_mm": 12.0
+    },
+    "driver_gear": {
+      "part_name": "driver_gear",
+      "pitch_diameter_mm": 90.0,
+      "thickness_mm": 12.0,
+      "bore_diameter_mm": 12.0,
+      "tooth_count": 30.0
+    },
+    "idler_gear": {
+      "part_name": "idler_gear",
+      "pitch_diameter_mm": 60.0,
+      "thickness_mm": 12.0,
+      "bore_diameter_mm": 10.0,
+      "tooth_count": 20.0
+    },
+    "output_gear": {
+      "part_name": "output_gear",
+      "pitch_diameter_mm": 120.0,
+      "thickness_mm": 14.0,
+      "bore_diameter_mm": 14.0,
+      "tooth_count": 40.0
+    },
+    "assembly": {
+      "assembly_name": "slider_crank_gear_train_assembly",
+      "mate_strategy": "basic_alignment",
+      "driver_to_idler_center_distance_mm": 75.0,
+      "idler_to_output_center_distance_mm": 90.0
+    }
+  },
+  "mate_plan": {
+    "schema_version": "cad_mate_plan_v1",
+    "mechanism_type": "slider_crank_with_gear_train",
+    "plan_name": "combined_cross_anchor_basic_mate_plan",
+    "execution_mode": "combined_cross_anchor_plane_alignment_with_save_reopen_repair",
+    "kinematic_scope": "basic_spatial_alignment",
+    "planned_mate_count": 6,
+    "critical_mates": [
+      {
+        "id": "crank_to_rod_front_plane",
+        "type": "plane_anchor",
+        "entities": [
+          "Front Plane@crank_disk",
+          "Front Plane@connecting_rod"
+        ]
+      },
+      {
+        "id": "rod_to_slider_front_plane",
+        "type": "plane_anchor",
+        "entities": [
+          "Front Plane@connecting_rod",
+          "Front Plane@slider_block"
+        ]
+      },
+      {
+        "id": "driver_to_idler_top_plane",
+        "type": "plane_anchor",
+        "entities": [
+          "Top Plane@driver_gear",
+          "Top Plane@idler_gear"
+        ]
+      },
+      {
+        "id": "idler_to_output_top_plane",
+        "type": "plane_anchor",
+        "entities": [
+          "Top Plane@idler_gear",
+          "Top Plane@output_gear"
+        ]
+      },
+      {
+        "id": "crank_to_driver_cross_anchor",
+        "type": "cross_anchor_plane",
+        "entities": [
+          "Right Plane@crank_disk",
+          "Right Plane@driver_gear"
+        ]
+      },
+      {
+        "id": "slider_to_output_cross_anchor",
+        "type": "cross_anchor_plane",
+        "entities": [
+          "Right Plane@slider_block",
+          "Right Plane@output_gear"
+        ]
+      }
+    ],
+    "optional_mates": [],
+    "notes": [
+      "Current plan focuses on stable spatial anchoring across the two sub-mechanisms.",
+      "Torque-transfer coupling, gear meshing, and motion-defining joints remain outside milestone 1.8."
+    ]
+  },
+  "mate_plan_summary": {
+    "schema_version": "cad_mate_plan_v1",
+    "plan_name": "combined_cross_anchor_basic_mate_plan",
+    "mechanism_type": "slider_crank_with_gear_train",
+    "execution_mode": "combined_cross_anchor_plane_alignment_with_save_reopen_repair",
+    "kinematic_scope": "basic_spatial_alignment",
+    "planned_mate_count": 6,
+    "critical_mate_ids": [
+      "crank_to_rod_front_plane",
+      "rod_to_slider_front_plane",
+      "driver_to_idler_top_plane",
+      "idler_to_output_top_plane",
+      "crank_to_driver_cross_anchor",
+      "slider_to_output_cross_anchor"
+    ],
+    "optional_mate_ids": []
+  }
+}

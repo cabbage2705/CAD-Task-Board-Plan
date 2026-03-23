@@ -1,0 +1,393 @@
+{
+  "packet_type": "approval_packet_v1.0",
+  "package_identity": {
+    "task_id": "task-23c10ad6",
+    "title": "Torsion machine basic set",
+    "artifact_root": "task-23c10ad6"
+  },
+  "checker_status": "SAFE",
+  "native_cad_files": [
+    "main_torsion_shaft.sldprt",
+    "clamp_jaw.sldprt",
+    "torsion_machine_assembly.sldasm"
+  ],
+  "review_files": [
+    "assembly.step"
+  ],
+  "pdf_review_files": [
+    "shaft_review.pdf",
+    "clamp_review.pdf",
+    "assembly_review.pdf"
+  ],
+  "pdf_export_status": "full_pdf_package",
+  "pdf_limitations": [],
+  "pdf_quality_notes": [
+    "A full PDF review package is available for operator-facing review.",
+    "SolidWorks SaveAs3 returned a non-success value for shaft_review.pdf, but the PDF file exists and was accepted.",
+    "SolidWorks SaveAs3 returned a non-success value for clamp_review.pdf, but the PDF file exists and was accepted.",
+    "SolidWorks SaveAs3 returned a non-success value for assembly_review.pdf, but the PDF file exists and was accepted.",
+    "SolidWorks SaveAs3 reported a non-success return value for shaft review PDF, but the generated PDF file exists.",
+    "SolidWorks SaveAs3 reported a non-success return value for clamp review PDF, but the generated PDF file exists.",
+    "SolidWorks SaveAs3 reported a non-success return value for assembly review PDF, but the generated PDF file exists."
+  ],
+  "bom_path": "bom.csv",
+  "bom_summary": {
+    "bom_path": "bom.csv",
+    "row_count": 3,
+    "fields_present": [
+      "part_name",
+      "file_name",
+      "quantity",
+      "type",
+      "material",
+      "classification",
+      "revision",
+      "source",
+      "generated_by",
+      "notes"
+    ],
+    "part_row_count": 2,
+    "assembly_row_count": 1,
+    "missing_metadata_row_count": 3
+  },
+  "bom_quality_notes": [
+    "Material metadata remains unknown for one or more BOM rows because no authoritative material source is available.",
+    "Revision metadata remains unknown for one or more BOM rows because no revision control source is connected yet."
+  ],
+  "missing_bom_metadata": [
+    {
+      "part_name": "main_torsion_shaft",
+      "file_name": "main_torsion_shaft.sldprt",
+      "missing_fields": [
+        "material",
+        "revision"
+      ]
+    },
+    {
+      "part_name": "clamp_jaw",
+      "file_name": "clamp_jaw.sldprt",
+      "missing_fields": [
+        "material",
+        "revision"
+      ]
+    },
+    {
+      "part_name": "torsion_machine_assembly",
+      "file_name": "torsion_machine_assembly.sldasm",
+      "missing_fields": [
+        "material",
+        "revision"
+      ]
+    }
+  ],
+  "review_bundle_files": {
+    "summary": "summary.md",
+    "package_summary": "package_summary.json",
+    "approval_packet": "approval_packet.json",
+    "bom": "bom.csv",
+    "release_packet": ""
+  },
+  "assembly_status": "partial_alignment_only",
+  "floating_components_detected": 1,
+  "floating_component_details": [
+    {
+      "component_name": "clamp_jaw",
+      "reason": "Only a subset of planned mates succeeded.",
+      "evidence": "Assembly reached partial_alignment_only and review package remains constrained only by basic alignment.",
+      "suggested_fix": "Inspect plane/concentric references and rerun a controlled mate repair attempt."
+    }
+  ],
+  "mate_diagnostics": {
+    "mate_attempted": true,
+    "mate_succeeded": false,
+    "mate_count": 1,
+    "floating_components_detected": 1,
+    "post_mate_validation_status": "warning",
+    "failed_mate_details": [
+      {
+        "mate_type": "concentric",
+        "target_entities": [
+          "ShaftMateAxis@main_torsion_shaft-1",
+          "ClampMateAxis@clamp_jaw-1"
+        ],
+        "error_message": "Required assembly axes were not selectable.",
+        "stage": "selection",
+        "retry_attempted": true,
+        "retry_result": "selection_failed",
+        "repair_strategy_used": "reselect_reference_axes_after_rebuild"
+      }
+    ],
+    "mate_attempt_summary": {
+      "attempted": 2,
+      "succeeded": 1,
+      "failed": 1
+    },
+    "mate_failure_summary": [
+      {
+        "mate_type": "concentric",
+        "stage": "selection",
+        "error_message": "Required assembly axes were not selectable.",
+        "retry_attempted": true,
+        "retry_result": "selection_failed",
+        "repair_strategy_used": "reselect_reference_axes_after_rebuild"
+      }
+    ],
+    "floating_component_hints": [
+      "clamp_jaw may remain partially floating because only a subset of mates succeeded.",
+      "torsion_machine_assembly may still allow limited component motion during review."
+    ],
+    "floating_component_details": [
+      {
+        "component_name": "clamp_jaw",
+        "reason": "Only a subset of planned mates succeeded.",
+        "evidence": "Assembly reached partial_alignment_only and review package remains constrained only by basic alignment.",
+        "suggested_fix": "Inspect plane/concentric references and rerun a controlled mate repair attempt."
+      }
+    ],
+    "underconstrained_component_hints": [
+      "clamp_jaw may remain partially floating because only a subset of mates succeeded.",
+      {
+        "component_name": "torsion_machine_assembly",
+        "hint": "Assembly may still allow limited motion during review because only basic alignment was achieved."
+      }
+    ],
+    "repair_attempted": true,
+    "repair_succeeded": false
+  },
+  "warnings": [
+    {
+      "code": "REFERENCE_AXIS_WARNING",
+      "severity": "warning",
+      "message": "Reference axis ShaftMateAxis creation failed: No supported reference-axis creation API was available on the current SolidWorks COM object.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SAVE_RETURN_VALUE_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for main_torsion_shaft.sldprt, but the file exists and was accepted.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "REFERENCE_AXIS_WARNING",
+      "severity": "warning",
+      "message": "Reference axis ClampMateAxis creation failed: No supported reference-axis creation API was available on the current SolidWorks COM object.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SAVE_RETURN_VALUE_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for clamp_jaw.sldprt, but the file exists and was accepted.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "REFERENCE_AXIS_WARNING",
+      "severity": "warning",
+      "message": "Concentric mate axis selection failed for shaft reference axis: ShaftMateAxis@main_torsion_shaft<1>@torsion_machine_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "REFERENCE_AXIS_WARNING",
+      "severity": "warning",
+      "message": "Concentric mate axis selection failed for clamp reference axis: ClampMateAxis@clamp_jaw<1>@torsion_machine_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CONCENTRIC_MATE_WARNING",
+      "severity": "warning",
+      "message": "Concentric mate attempt failed because reference axes could not be selected in the assembly.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "REFERENCE_AXIS_WARNING",
+      "severity": "warning",
+      "message": "Concentric mate axis selection failed for shaft reference axis: ShaftMateAxis@main_torsion_shaft<1>@torsion_machine_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "REFERENCE_AXIS_WARNING",
+      "severity": "warning",
+      "message": "Concentric mate axis selection failed for clamp reference axis: ClampMateAxis@clamp_jaw<1>@torsion_machine_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Front Plane selection failed for shaft component: Front Plane@main_torsion_shaft<1>@torsion_machine_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Front Plane selection failed for clamp component: Front Plane@clamp_jaw<1>@torsion_machine_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SUPPLEMENTAL_MATE_WARNING",
+      "severity": "warning",
+      "message": "Supplemental plane mate could not be attempted because assembly planes were not selectable.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Right Plane selection failed for shaft component: Right Plane@main_torsion_shaft<1>@torsion_machine_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Right Plane selection failed for clamp component: Right Plane@clamp_jaw<1>@torsion_machine_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Initial in-memory mate pass did not produce a reliable selection context; runner will attempt a save-and-reopen repair.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SAVE_RETURN_VALUE_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for torsion_machine_assembly.sldasm, but the file exists and was accepted.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "REFERENCE_AXIS_WARNING",
+      "severity": "warning",
+      "message": "Concentric mate axis selection failed for shaft reference axis: ShaftMateAxis@main_torsion_shaft<1>@torsion_machine_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "REFERENCE_AXIS_WARNING",
+      "severity": "warning",
+      "message": "Concentric mate axis selection failed for clamp reference axis: ClampMateAxis@clamp_jaw<1>@torsion_machine_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CONCENTRIC_MATE_WARNING",
+      "severity": "warning",
+      "message": "Concentric mate attempt failed because reference axes could not be selected in the assembly.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "REFERENCE_AXIS_WARNING",
+      "severity": "warning",
+      "message": "Concentric mate axis selection failed for shaft reference axis: ShaftMateAxis@main_torsion_shaft<1>@torsion_machine_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "REFERENCE_AXIS_WARNING",
+      "severity": "warning",
+      "message": "Concentric mate axis selection failed for clamp reference axis: ClampMateAxis@clamp_jaw<1>@torsion_machine_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Save-and-reopen repair produced assembly status partial_alignment_only with mate_count=1.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SAVE_RETURN_VALUE_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for torsion_machine_assembly.sldasm, but the file exists and was accepted.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SAVE_RETURN_VALUE_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for assembly.step, but the file exists and was accepted.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "ASSEMBLY_PARTIAL_ALIGNMENT",
+      "severity": "warning",
+      "message": "Assembly created but only partial alignment was achieved.",
+      "source": "local_cad_runner",
+      "related_artifact": "torsion_machine_assembly.sldasm"
+    },
+    {
+      "code": "FLOATING_COMPONENTS_PRESENT",
+      "severity": "warning",
+      "message": "Assembly diagnostics suggest one or more components may still be floating or under-constrained.",
+      "source": "local_cad_runner",
+      "related_artifact": "torsion_machine_assembly.sldasm"
+    },
+    {
+      "code": "MATE_REPAIR_FAILED",
+      "severity": "warning",
+      "message": "The local runner attempted one safe mate repair strategy but the assembly still did not reach full basic mate quality.",
+      "source": "local_cad_runner",
+      "related_artifact": "torsion_machine_assembly.sldasm"
+    },
+    {
+      "code": "PDF_SAVE_RETURN_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for shaft_review.pdf, but the PDF file exists and was accepted.",
+      "source": "local_cad_runner",
+      "related_artifact": "shaft_review.pdf"
+    },
+    {
+      "code": "PDF_SAVE_RETURN_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for clamp_review.pdf, but the PDF file exists and was accepted.",
+      "source": "local_cad_runner",
+      "related_artifact": "clamp_review.pdf"
+    },
+    {
+      "code": "PDF_SAVE_RETURN_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for assembly_review.pdf, but the PDF file exists and was accepted.",
+      "source": "local_cad_runner",
+      "related_artifact": "assembly_review.pdf"
+    }
+  ],
+  "warning_severity_summary": {
+    "info_count": 0,
+    "warning_count": 30,
+    "blocking_warning_count": 0,
+    "has_blocking_warning": false
+  },
+  "release_blockers": [
+    "ASSEMBLY_ALIGNMENT_INCOMPLETE",
+    "POST_MATE_VALIDATION_WARNING",
+    "FLOATING_COMPONENTS_PRESENT",
+    "MATE_REPAIR_FAILED"
+  ],
+  "diagnostics_refs": {
+    "check_report": "check_report.json",
+    "cad_manifest": "cad_manifest.json",
+    "runner_stdout_log": "runner_stdout.log",
+    "runner_stderr_log": "runner_stderr.log"
+  },
+  "assembly_quality_summary": {
+    "assembly_status": "partial_alignment_only",
+    "mate_attempted": true,
+    "mate_succeeded": false,
+    "mate_count": 1,
+    "floating_components_detected": 1,
+    "post_mate_validation_status": "warning",
+    "release_readiness": "review_only",
+    "repair_attempted": true,
+    "repair_succeeded": false
+  },
+  "post_mate_validation_status": "warning",
+  "mate_attempt_summary": {
+    "attempted": 2,
+    "succeeded": 1,
+    "failed": 1
+  },
+  "mate_failure_summary": [
+    {
+      "mate_type": "concentric",
+      "stage": "selection",
+      "error_message": "Required assembly axes were not selectable.",
+      "retry_attempted": true,
+      "retry_result": "selection_failed",
+      "repair_strategy_used": "reselect_reference_axes_after_rebuild"
+    }
+  ],
+  "repair_attempted": true,
+  "repair_succeeded": false,
+  "release_readiness": "review_only"
+}

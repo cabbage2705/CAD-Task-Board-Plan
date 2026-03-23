@@ -1,0 +1,30 @@
+Reference axis ShaftMateAxis creation failed: No supported reference-axis creation API was available on the current SolidWorks COM object.
+SolidWorks SaveAs3 returned a non-success value for main_torsion_shaft.sldprt, but the file exists and was accepted.
+Reference axis ClampMateAxis creation failed: No supported reference-axis creation API was available on the current SolidWorks COM object.
+SolidWorks SaveAs3 returned a non-success value for clamp_jaw.sldprt, but the file exists and was accepted.
+Concentric mate axis selection failed for shaft reference axis: ShaftMateAxis@main_torsion_shaft<1>@torsion_machine_assembly: returned False
+Concentric mate axis selection failed for clamp reference axis: ClampMateAxis@clamp_jaw<1>@torsion_machine_assembly: returned False
+Concentric mate attempt failed because reference axes could not be selected in the assembly.
+Concentric mate axis selection failed for shaft reference axis: ShaftMateAxis@main_torsion_shaft<1>@torsion_machine_assembly: returned False
+Concentric mate axis selection failed for clamp reference axis: ClampMateAxis@clamp_jaw<1>@torsion_machine_assembly: returned False
+Front Plane selection failed for shaft component: Front Plane@main_torsion_shaft<1>@torsion_machine_assembly: returned False
+Front Plane selection failed for clamp component: Front Plane@clamp_jaw<1>@torsion_machine_assembly: returned False
+Supplemental plane mate could not be attempted because assembly planes were not selectable.
+Right Plane selection failed for shaft component: Right Plane@main_torsion_shaft<1>@torsion_machine_assembly: returned False
+Right Plane selection failed for clamp component: Right Plane@clamp_jaw<1>@torsion_machine_assembly: returned False
+Initial in-memory mate pass did not produce a reliable selection context; runner will attempt a save-and-reopen repair.
+SolidWorks SaveAs3 returned a non-success value for torsion_machine_assembly.sldasm, but the file exists and was accepted.
+Concentric mate axis selection failed for shaft reference axis: ShaftMateAxis@main_torsion_shaft<1>@torsion_machine_assembly: returned False
+Concentric mate axis selection failed for clamp reference axis: ClampMateAxis@clamp_jaw<1>@torsion_machine_assembly: returned False
+Concentric mate attempt failed because reference axes could not be selected in the assembly.
+Concentric mate axis selection failed for shaft reference axis: ShaftMateAxis@main_torsion_shaft<1>@torsion_machine_assembly: returned False
+Concentric mate axis selection failed for clamp reference axis: ClampMateAxis@clamp_jaw<1>@torsion_machine_assembly: returned False
+Save-and-reopen repair produced assembly status partial_alignment_only with mate_count=1.
+SolidWorks SaveAs3 returned a non-success value for torsion_machine_assembly.sldasm, but the file exists and was accepted.
+SolidWorks SaveAs3 returned a non-success value for assembly.step, but the file exists and was accepted.
+Assembly created but only partial alignment was achieved.
+Assembly diagnostics suggest one or more components may still be floating or under-constrained.
+The local runner attempted one safe mate repair strategy but the assembly still did not reach full basic mate quality.
+SolidWorks SaveAs3 returned a non-success value for shaft_review.pdf, but the PDF file exists and was accepted.
+SolidWorks SaveAs3 returned a non-success value for clamp_review.pdf, but the PDF file exists and was accepted.
+SolidWorks SaveAs3 returned a non-success value for assembly_review.pdf, but the PDF file exists and was accepted.

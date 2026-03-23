@@ -1,0 +1,28 @@
+{
+  "summary_format": "review_release_package_v0.7",
+  "generated_native_files": [
+    "main_torsion_shaft.sldprt",
+    "clamp_jaw.sldprt",
+    "torsion_machine_assembly.sldasm"
+  ],
+  "exported_neutral_files": [
+    "assembly.step"
+  ],
+  "checker_status": "SAFE",
+  "assembly_status": "partial_alignment_only",
+  "warnings": [
+    "SolidWorks SaveAs3 returned a non-success value for main_torsion_shaft.sldprt, but the file exists and was accepted.",
+    "SolidWorks SaveAs3 returned a non-success value for clamp_jaw.sldprt, but the file exists and was accepted.",
+    "Assembly was created with inserted components and basic alignment only; advanced mates were not applied in milestone 0.6.",
+    "SolidWorks SaveAs3 returned a non-success value for torsion_machine_assembly.sldasm, but the file exists and was accepted.",
+    "SolidWorks SaveAs3 returned a non-success value for assembly.step, but the file exists and was accepted.",
+    "PDF export is not implemented in milestone 0.7; review package currently includes native CAD and STEP only."
+  ],
+  "timestamps": {
+    "checked_at": "2026-03-21T13:01:17.895260+00:00",
+    "cad_generated_at": "2026-03-21T13:01:29.793937+00:00",
+    "packaged_at": "2026-03-21T13:01:30.418905+00:00"
+  },
+  "bom_file": "bom.csv",
+  "summary_path": "package_summary.json"
+}

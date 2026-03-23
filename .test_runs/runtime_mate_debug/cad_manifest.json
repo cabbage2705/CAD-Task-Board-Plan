@@ -1,0 +1,349 @@
+{
+  "runner_name": "local_cad_runner",
+  "backend_type": "solidworks_pywin32",
+  "created_at": "2026-03-21T16:45:26.088506+00:00",
+  "status": "SUCCESS",
+  "generated_files": [
+    "main_torsion_shaft.sldprt",
+    "clamp_jaw.sldprt",
+    "torsion_machine_assembly.sldasm"
+  ],
+  "shaft_file": "main_torsion_shaft.sldprt",
+  "clamp_file": "clamp_jaw.sldprt",
+  "assembly_file": "torsion_machine_assembly.sldasm",
+  "parameters_used": {
+    "shaft": {
+      "part_name": "main_torsion_shaft",
+      "shaft_length_mm": 120.0,
+      "shaft_diameter_mm": 20.0
+    },
+    "clamp_jaw": {
+      "part_name": "clamp_jaw",
+      "jaw_length_mm": 50.0,
+      "jaw_width_mm": 40.0,
+      "jaw_thickness_mm": 20.0,
+      "jaw_hole_diameter_mm": 20.5
+    },
+    "assembly": {
+      "assembly_name": "torsion_machine_assembly",
+      "mate_strategy": "basic_alignment"
+    }
+  },
+  "mate_attempted": true,
+  "mate_succeeded": false,
+  "mate_count": 0,
+  "floating_components_detected": 1,
+  "post_mate_verification_run": true,
+  "floating_component_details": [
+    {
+      "component_name": "clamp_jaw",
+      "reason": "No reliable mate set was established.",
+      "evidence": "Assembly remained in mate_attempt_failed after the single repair strategy.",
+      "suggested_fix": "Inspect reference axis/plane availability and confirm entity selection is valid before retrying."
+    }
+  ],
+  "underconstrained_component_hints": [
+    "clamp_jaw is likely still floating because basic mates could not be completed.",
+    {
+      "component_name": "main_torsion_shaft",
+      "hint": "Shaft alignment could not be fully validated in the assembly."
+    }
+  ],
+  "mate_attempt_summary": {
+    "attempted": 2,
+    "succeeded": 0,
+    "failed": 2
+  },
+  "mate_failure_summary": [
+    {
+      "mate_type": "concentric",
+      "stage": "exception",
+      "error_message": "(-2147352571, 'Type mismatch.', None, 8)",
+      "retry_attempted": false,
+      "retry_result": null,
+      "repair_strategy_used": null
+    },
+    {
+      "mate_type": "coincident_plane",
+      "stage": "exception",
+      "error_message": "(-2147352571, 'Type mismatch.', None, 8)",
+      "retry_attempted": false,
+      "retry_result": null,
+      "repair_strategy_used": null
+    }
+  ],
+  "repair_attempted": false,
+  "repair_succeeded": false,
+  "pdf_export_attempted": true,
+  "pdf_export_succeeded": true,
+  "pdf_files": [
+    "shaft_review.pdf",
+    "clamp_review.pdf",
+    "assembly_review.pdf"
+  ],
+  "pdf_export_status": "full_pdf_package",
+  "pdf_export_warnings": [
+    {
+      "code": "PDF_SAVE_RETURN_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for shaft_review.pdf, but the PDF file exists and was accepted.",
+      "source": "local_cad_runner",
+      "related_artifact": "shaft_review.pdf"
+    },
+    {
+      "code": "PDF_SAVE_RETURN_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for clamp_review.pdf, but the PDF file exists and was accepted.",
+      "source": "local_cad_runner",
+      "related_artifact": "clamp_review.pdf"
+    },
+    {
+      "code": "PDF_SAVE_RETURN_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for assembly_review.pdf, but the PDF file exists and was accepted.",
+      "source": "local_cad_runner",
+      "related_artifact": "assembly_review.pdf"
+    }
+  ],
+  "pdf_limitations": [],
+  "pdf_runtime_notes": [
+    "SolidWorks SaveAs3 reported a non-success return value for shaft review PDF, but the generated PDF file exists.",
+    "SolidWorks SaveAs3 reported a non-success return value for clamp review PDF, but the generated PDF file exists.",
+    "SolidWorks SaveAs3 reported a non-success return value for assembly review PDF, but the generated PDF file exists."
+  ],
+  "post_mate_validation_status": "failed",
+  "release_readiness": "not_release_ready",
+  "release_blockers": [
+    "BLOCKING_WARNING_PRESENT",
+    "ASSEMBLY_ALIGNMENT_INCOMPLETE",
+    "POST_MATE_VALIDATION_FAILED",
+    "FLOATING_COMPONENTS_PRESENT"
+  ],
+  "assembly_status": "mate_attempt_failed",
+  "warnings": [
+    {
+      "code": "REFERENCE_AXIS_WARNING",
+      "severity": "warning",
+      "message": "Reference axis ShaftMateAxis creation failed: (-2147352571, 'Type mismatch.', None, 8)",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SAVE_RETURN_VALUE_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for main_torsion_shaft.sldprt, but the file exists and was accepted.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "REFERENCE_AXIS_WARNING",
+      "severity": "warning",
+      "message": "Reference axis ClampMateAxis creation failed: (-2147352571, 'Type mismatch.', None, 8)",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SAVE_RETURN_VALUE_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for clamp_jaw.sldprt, but the file exists and was accepted.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Concentric mate attempt raised an exception: (-2147352571, 'Type mismatch.', None, 8)",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SUPPLEMENTAL_MATE_WARNING",
+      "severity": "warning",
+      "message": "Supplemental plane mate attempt raised an exception: (-2147352571, 'Type mismatch.', None, 8)",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SAVE_RETURN_VALUE_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for torsion_machine_assembly.sldasm, but the file exists and was accepted.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SAVE_RETURN_VALUE_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for torsion_machine_assembly.step, but the file exists and was accepted.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "ASSEMBLY_MATE_FAILED",
+      "severity": "blocking_warning",
+      "message": "Assembly was created but basic mate creation failed.",
+      "source": "local_cad_runner",
+      "related_artifact": "torsion_machine_assembly.sldasm"
+    },
+    {
+      "code": "FLOATING_COMPONENTS_PRESENT",
+      "severity": "warning",
+      "message": "Assembly diagnostics suggest one or more components may still be floating or under-constrained.",
+      "source": "local_cad_runner",
+      "related_artifact": "torsion_machine_assembly.sldasm"
+    },
+    {
+      "code": "PDF_SAVE_RETURN_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for shaft_review.pdf, but the PDF file exists and was accepted.",
+      "source": "local_cad_runner",
+      "related_artifact": "shaft_review.pdf"
+    },
+    {
+      "code": "PDF_SAVE_RETURN_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for clamp_review.pdf, but the PDF file exists and was accepted.",
+      "source": "local_cad_runner",
+      "related_artifact": "clamp_review.pdf"
+    },
+    {
+      "code": "PDF_SAVE_RETURN_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for assembly_review.pdf, but the PDF file exists and was accepted.",
+      "source": "local_cad_runner",
+      "related_artifact": "assembly_review.pdf"
+    }
+  ],
+  "warning_severity_summary": {
+    "info_count": 0,
+    "warning_count": 12,
+    "blocking_warning_count": 1,
+    "has_blocking_warning": true
+  },
+  "failed_mate_details": [
+    {
+      "mate_type": "concentric",
+      "target_entities": [
+        "ShaftMateAxis@main_torsion_shaft-1@torsion_machine_assembly",
+        "ClampMateAxis@clamp_jaw-1@torsion_machine_assembly"
+      ],
+      "stage": "exception",
+      "error_message": "(-2147352571, 'Type mismatch.', None, 8)",
+      "retry_attempted": false,
+      "retry_result": null,
+      "repair_strategy_used": null
+    },
+    {
+      "mate_type": "coincident_plane",
+      "target_entities": [
+        "Front Plane@main_torsion_shaft-1@torsion_machine_assembly",
+        "Front Plane@clamp_jaw-1@torsion_machine_assembly"
+      ],
+      "stage": "exception",
+      "error_message": "(-2147352571, 'Type mismatch.', None, 8)",
+      "retry_attempted": false,
+      "retry_result": null,
+      "repair_strategy_used": null
+    }
+  ],
+  "floating_component_hints": [
+    "clamp_jaw is likely still floating because basic mates could not be completed.",
+    "main_torsion_shaft alignment could not be fully validated in the assembly."
+  ],
+  "exported_files": [
+    "torsion_machine_assembly.step"
+  ],
+  "stdout_log": "runner_stdout.log",
+  "stderr_log": "runner_stderr.log",
+  "output_file": "main_torsion_shaft.sldprt",
+  "save_results": {
+    "shaft": {
+      "save_return_value": false,
+      "output_size_bytes": 68906,
+      "pdf_export": {
+        "attempted": true,
+        "succeeded": true,
+        "file": "shaft_review.pdf",
+        "warnings": [
+          {
+            "code": "PDF_SAVE_RETURN_WARNING",
+            "severity": "warning",
+            "message": "SolidWorks SaveAs3 returned a non-success value for shaft_review.pdf, but the PDF file exists and was accepted.",
+            "source": "local_cad_runner",
+            "related_artifact": "shaft_review.pdf"
+          }
+        ],
+        "limitations": [],
+        "runtime_note": "SolidWorks SaveAs3 reported a non-success return value for shaft review PDF, but the generated PDF file exists."
+      }
+    },
+    "clamp_jaw": {
+      "save_return_value": false,
+      "output_size_bytes": 60353,
+      "pdf_export": {
+        "attempted": true,
+        "succeeded": true,
+        "file": "clamp_review.pdf",
+        "warnings": [
+          {
+            "code": "PDF_SAVE_RETURN_WARNING",
+            "severity": "warning",
+            "message": "SolidWorks SaveAs3 returned a non-success value for clamp_review.pdf, but the PDF file exists and was accepted.",
+            "source": "local_cad_runner",
+            "related_artifact": "clamp_review.pdf"
+          }
+        ],
+        "limitations": [],
+        "runtime_note": "SolidWorks SaveAs3 reported a non-success return value for clamp review PDF, but the generated PDF file exists."
+      }
+    },
+    "assembly": {
+      "mate_attempted": true,
+      "mate_succeeded": false,
+      "mate_count": 0,
+      "failed_mate_details": [
+        {
+          "mate_type": "concentric",
+          "target_entities": [
+            "ShaftMateAxis@main_torsion_shaft-1@torsion_machine_assembly",
+            "ClampMateAxis@clamp_jaw-1@torsion_machine_assembly"
+          ],
+          "stage": "exception",
+          "error_message": "(-2147352571, 'Type mismatch.', None, 8)",
+          "retry_attempted": false,
+          "retry_result": null,
+          "repair_strategy_used": null
+        },
+        {
+          "mate_type": "coincident_plane",
+          "target_entities": [
+            "Front Plane@main_torsion_shaft-1@torsion_machine_assembly",
+            "Front Plane@clamp_jaw-1@torsion_machine_assembly"
+          ],
+          "stage": "exception",
+          "error_message": "(-2147352571, 'Type mismatch.', None, 8)",
+          "retry_attempted": false,
+          "retry_result": null,
+          "repair_strategy_used": null
+        }
+      ],
+      "repair_attempted": false,
+      "repair_succeeded": false,
+      "assembly_file": {
+        "save_return_value": false,
+        "output_size_bytes": 65592
+      },
+      "step_file": {
+        "save_return_value": false,
+        "output_size_bytes": 42717
+      },
+      "pdf_export": {
+        "attempted": true,
+        "succeeded": true,
+        "file": "assembly_review.pdf",
+        "warnings": [
+          {
+            "code": "PDF_SAVE_RETURN_WARNING",
+            "severity": "warning",
+            "message": "SolidWorks SaveAs3 returned a non-success value for assembly_review.pdf, but the PDF file exists and was accepted.",
+            "source": "local_cad_runner",
+            "related_artifact": "assembly_review.pdf"
+          }
+        ],
+        "limitations": [],
+        "runtime_note": "SolidWorks SaveAs3 reported a non-success return value for assembly review PDF, but the generated PDF file exists."
+      }
+    }
+  }
+}

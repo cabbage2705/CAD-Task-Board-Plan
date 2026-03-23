@@ -1,0 +1,13 @@
+{
+  "task_id": "task-fcf76468",
+  "title": "Failed demo plate",
+  "user_goal": "Create a fixture plate",
+  "inferred_design_type": "plate",
+  "required_inputs": [],
+  "missing_inputs": [],
+  "assumptions": [
+    "Planner generated a minimal local-first spec for milestone 0.2.",
+    "Provided required_inputs were blank or invalid and must be corrected.",
+    "Inferred design type: plate."
+  ]
+}

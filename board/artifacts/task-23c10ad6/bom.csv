@@ -1,0 +1,4 @@
+part_name,file_name,quantity,type,material,classification,revision,source,generated_by,notes
+main_torsion_shaft,main_torsion_shaft.sldprt,1,part,unknown,torsion_shaft_part,unknown,cad_parameters,cad_executor_worker,Material and revision remain unknown because no authoritative BOM metadata source was provided in the current workflow.
+clamp_jaw,clamp_jaw.sldprt,1,part,unknown,clamp_component_part,unknown,cad_parameters,cad_executor_worker,Material and revision remain unknown because no authoritative BOM metadata source was provided in the current workflow.
+torsion_machine_assembly,torsion_machine_assembly.sldasm,1,assembly,not_available,mechanical_assembly,unknown,cad_executor_worker,cad_executor_worker,Assembly row summarizes the generated review package assembly; material metadata is not tracked separately at this level.

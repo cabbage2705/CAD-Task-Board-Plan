@@ -1,0 +1,133 @@
+{
+  "runner_name": "local_cad_runner",
+  "backend_type": "solidworks_pywin32",
+  "created_at": "2026-03-22T05:01:14.045586+00:00",
+  "status": "FAILED",
+  "generated_files": [
+    "crank_disk.sldprt",
+    "connecting_rod.sldprt",
+    "slider_block.sldprt",
+    "slider_crank_assembly.sldasm"
+  ],
+  "shaft_file": "crank_disk.sldprt",
+  "clamp_file": "connecting_rod.sldprt",
+  "assembly_file": "slider_crank_assembly.sldasm",
+  "parameters_used": {
+    "mechanism": {
+      "mechanism_type": "slider_crank"
+    },
+    "crank_disk": {
+      "part_name": "crank_disk",
+      "crank_radius_mm": 25.0,
+      "crank_thickness_mm": 10.0,
+      "bore_diameter_mm": 8.0,
+      "pin_diameter_mm": 10.0
+    },
+    "connecting_rod": {
+      "part_name": "connecting_rod",
+      "rod_length_mm": 80.0,
+      "rod_width_mm": 20.0,
+      "rod_thickness_mm": 10.0,
+      "big_end_diameter_mm": 16.0,
+      "small_end_diameter_mm": 12.0
+    },
+    "slider_block": {
+      "part_name": "slider_block",
+      "slider_length_mm": 50.0,
+      "slider_width_mm": 35.0,
+      "slider_thickness_mm": 20.0,
+      "pin_hole_diameter_mm": 10.0
+    },
+    "assembly": {
+      "assembly_name": "slider_crank_assembly",
+      "mate_strategy": "basic_alignment"
+    }
+  },
+  "mate_attempted": false,
+  "mate_succeeded": false,
+  "mate_count": 0,
+  "floating_components_detected": 1,
+  "post_mate_verification_run": false,
+  "floating_component_details": [
+    {
+      "component_name": "connecting_rod",
+      "reason": "No reliable mate set was established.",
+      "evidence": "Assembly remained in mate_attempt_failed after the single repair strategy.",
+      "suggested_fix": "Inspect reference axis/plane availability and confirm entity selection is valid before retrying."
+    }
+  ],
+  "underconstrained_component_hints": [
+    "connecting_rod is likely still floating because basic mates could not be completed.",
+    {
+      "component_name": "slider_block",
+      "hint": "Shaft alignment could not be fully validated in the assembly."
+    }
+  ],
+  "mate_attempt_summary": {
+    "attempted": 0,
+    "succeeded": 0,
+    "failed": 0
+  },
+  "mate_failure_summary": [],
+  "repair_attempted": false,
+  "repair_succeeded": false,
+  "pdf_export_attempted": false,
+  "pdf_export_succeeded": false,
+  "pdf_files": [],
+  "pdf_export_status": "pdf_export_not_available",
+  "pdf_export_warnings": [
+    {
+      "code": "PDF_EXPORT_NOT_AVAILABLE",
+      "severity": "info",
+      "message": "PDF review export is not available because CAD execution failed before any PDF export stage could run.",
+      "source": "local_cad_runner"
+    }
+  ],
+  "pdf_limitations": [
+    "PDF review export could not be attempted because CAD execution failed before any PDF stage ran."
+  ],
+  "pdf_runtime_notes": [
+    "No PDF runtime attempt was made because CAD execution failed before the PDF export stage."
+  ],
+  "post_mate_validation_status": "failed",
+  "release_readiness": "not_release_ready",
+  "release_blockers": [
+    "BLOCKING_WARNING_PRESENT",
+    "ASSEMBLY_ALIGNMENT_INCOMPLETE",
+    "POST_MATE_VALIDATION_FAILED",
+    "FLOATING_COMPONENTS_PRESENT"
+  ],
+  "assembly_status": "mate_attempt_failed",
+  "warnings": [
+    {
+      "code": "SAVE_RETURN_VALUE_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for crank_disk.sldprt, but the file exists and was accepted.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNNER_FAILED",
+      "severity": "blocking_warning",
+      "message": "SolidWorks failed to extrude the connecting rod.",
+      "source": "local_cad_runner",
+      "related_artifact": "slider_crank_assembly.sldasm"
+    }
+  ],
+  "warning_severity_summary": {
+    "info_count": 0,
+    "warning_count": 1,
+    "blocking_warning_count": 1,
+    "has_blocking_warning": true
+  },
+  "failed_mate_details": [],
+  "floating_component_hints": [
+    "connecting_rod is likely still floating because basic mates could not be completed.",
+    "slider_block alignment could not be fully validated in the assembly."
+  ],
+  "exported_files": [],
+  "stdout_log": "runner_stdout.log",
+  "stderr_log": "runner_stderr.log",
+  "output_file": "crank_disk.sldprt",
+  "error_message": "SolidWorks failed to extrude the connecting rod.",
+  "mechanism_type": "slider_crank"
+}

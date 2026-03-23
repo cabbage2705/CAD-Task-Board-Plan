@@ -1,0 +1,13 @@
+{
+  "task_id": "task-8d067095",
+  "status": "EXECUTED",
+  "required_for_next_milestone": [
+    "solidworks_adapter",
+    "native_part_export",
+    "drawing_export"
+  ],
+  "output_files": [
+    "cad_model.json",
+    "cad_manifest.json"
+  ]
+}

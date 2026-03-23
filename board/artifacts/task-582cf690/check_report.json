@@ -1,0 +1,7 @@
+{
+  "status": "SAFE",
+  "reasons": [
+    "Spec includes enough baseline inputs for the mock CAD pipeline."
+  ],
+  "checked_at": "2026-03-21T08:07:24.054138+00:00"
+}

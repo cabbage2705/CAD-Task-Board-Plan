@@ -1,0 +1,42 @@
+{
+  "task_id": "task-eb1b73a7",
+  "title": "debug",
+  "user_goal": "debug",
+  "inferred_design_type": "general_part",
+  "required_inputs": [
+    "overall dimensions",
+    "material",
+    "key constraints"
+  ],
+  "missing_inputs": [],
+  "engineering_inputs": {
+    "material": "aluminum_6061_t6",
+    "outer_diameter_mm": 20.0,
+    "inner_diameter_mm": 0.0,
+    "applied_torque_nm": 10.0,
+    "yield_shear_mpa": 207.0
+  },
+  "cad_parameters": {
+    "shaft": {
+      "part_name": "main_torsion_shaft",
+      "shaft_length_mm": 180.0,
+      "shaft_diameter_mm": 20.0
+    },
+    "clamp_jaw": {
+      "part_name": "clamp_jaw",
+      "jaw_length_mm": 50.0,
+      "jaw_width_mm": 40.0,
+      "jaw_thickness_mm": 20.0,
+      "jaw_hole_diameter_mm": 20.5
+    },
+    "assembly": {
+      "assembly_name": "torsion_machine_assembly",
+      "mate_strategy": "basic_alignment"
+    }
+  },
+  "assumptions": [
+    "Planner generated a minimal local-first spec for milestone 0.2.",
+    "required_inputs were inferred from the task goal because none were supplied.",
+    "Inferred design type: general_part."
+  ]
+}

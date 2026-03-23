@@ -1,0 +1,100 @@
+{
+  "schema_version": "cad_runner_input_v2",
+  "mechanism_type": "slider_crank",
+  "command_arguments": {
+    "mechanism_type": "slider_crank",
+    "output": "C:\\Users\\Windows 11 Home\\Desktop\\New folder\\board\\artifacts\\slider_crank_runtime_verification_inputjson\\crank_disk.sldprt",
+    "assembly_output": "C:\\Users\\Windows 11 Home\\Desktop\\New folder\\board\\artifacts\\slider_crank_runtime_verification_inputjson\\slider_crank_assembly.sldasm",
+    "step_output": "C:\\Users\\Windows 11 Home\\Desktop\\New folder\\board\\artifacts\\slider_crank_runtime_verification_inputjson\\assembly.step",
+    "rod_output": "C:\\Users\\Windows 11 Home\\Desktop\\New folder\\board\\artifacts\\slider_crank_runtime_verification_inputjson\\connecting_rod.sldprt",
+    "slider_output": "C:\\Users\\Windows 11 Home\\Desktop\\New folder\\board\\artifacts\\slider_crank_runtime_verification_inputjson\\slider_block.sldprt",
+    "crank_radius_mm": 40.0,
+    "crank_thickness_mm": 12.0,
+    "bore_diameter_mm": 8.0,
+    "pin_diameter_mm": 12.0,
+    "rod_length_mm": 140.0,
+    "rod_width_mm": 24.0,
+    "rod_thickness_mm": 12.0,
+    "big_end_diameter_mm": 24.0,
+    "small_end_diameter_mm": 18.0,
+    "slider_length_mm": 70.0,
+    "slider_width_mm": 45.0,
+    "slider_thickness_mm": 24.0,
+    "slider_hole_diameter_mm": 12.0,
+    "mate_strategy": "basic_alignment"
+  },
+  "cad_parameters": {
+    "mechanism": {
+      "mechanism_type": "slider_crank"
+    },
+    "crank_disk": {
+      "part_name": "crank_disk",
+      "crank_radius_mm": 40.0,
+      "crank_thickness_mm": 12.0,
+      "bore_diameter_mm": 8.0,
+      "pin_diameter_mm": 12.0
+    },
+    "connecting_rod": {
+      "part_name": "connecting_rod",
+      "rod_length_mm": 140.0,
+      "rod_width_mm": 24.0,
+      "rod_thickness_mm": 12.0,
+      "big_end_diameter_mm": 24.0,
+      "small_end_diameter_mm": 18.0
+    },
+    "slider_block": {
+      "part_name": "slider_block",
+      "slider_length_mm": 70.0,
+      "slider_width_mm": 45.0,
+      "slider_thickness_mm": 24.0,
+      "pin_hole_diameter_mm": 12.0
+    },
+    "assembly": {
+      "assembly_name": "slider_crank_assembly",
+      "mate_strategy": "basic_alignment"
+    }
+  },
+  "mate_plan": {
+    "schema_version": "cad_mate_plan_v1",
+    "mechanism_type": "slider_crank",
+    "plan_name": "slider_crank_basic_alignment_plan",
+    "execution_mode": "plane_only_with_save_reopen_repair",
+    "kinematic_scope": "review_layout_only",
+    "planned_mate_count": 2,
+    "critical_mates": [
+      {
+        "id": "crank_to_rod_front_plane",
+        "type": "plane_anchor",
+        "entities": [
+          "Front Plane@crank_disk",
+          "Front Plane@connecting_rod"
+        ]
+      },
+      {
+        "id": "rod_to_slider_front_plane",
+        "type": "plane_anchor",
+        "entities": [
+          "Front Plane@connecting_rod",
+          "Front Plane@slider_block"
+        ]
+      }
+    ],
+    "optional_mates": [],
+    "notes": [
+      "Current slider-crank path focuses on stable spatial review geometry before richer kinematic joints."
+    ]
+  },
+  "mate_plan_summary": {
+    "schema_version": "cad_mate_plan_v1",
+    "plan_name": "slider_crank_basic_alignment_plan",
+    "mechanism_type": "slider_crank",
+    "execution_mode": "plane_only_with_save_reopen_repair",
+    "kinematic_scope": "review_layout_only",
+    "planned_mate_count": 2,
+    "critical_mate_ids": [
+      "crank_to_rod_front_plane",
+      "rod_to_slider_front_plane"
+    ],
+    "optional_mate_ids": []
+  }
+}

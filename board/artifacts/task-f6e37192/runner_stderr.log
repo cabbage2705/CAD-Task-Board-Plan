@@ -1,0 +1,6 @@
+SolidWorks SaveAs3 returned a non-success value for main_torsion_shaft.sldprt, but the file exists and was accepted.
+SolidWorks SaveAs3 returned a non-success value for clamp_jaw.sldprt, but the file exists and was accepted.
+Assembly was created with inserted components and basic alignment only; advanced mates were not applied in milestone 0.6.
+SolidWorks SaveAs3 returned a non-success value for torsion_machine_assembly.sldasm, but the file exists and was accepted.
+SolidWorks SaveAs3 returned a non-success value for assembly.step, but the file exists and was accepted.
+PDF export is not implemented in milestone 0.7; review package currently includes native CAD and STEP only.

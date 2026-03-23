@@ -1,0 +1,7 @@
+{
+  "status": "FAILED",
+  "reasons": [
+    "No required_inputs were defined in spec.json."
+  ],
+  "checked_at": "2026-03-21T08:07:24.135847+00:00"
+}

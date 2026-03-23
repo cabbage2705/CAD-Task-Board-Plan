@@ -1,0 +1,13 @@
+Reference axis ShaftMateAxis creation failed: (-2147352571, 'Type mismatch.', None, 8)
+SolidWorks SaveAs3 returned a non-success value for main_torsion_shaft.sldprt, but the file exists and was accepted.
+Reference axis ClampMateAxis creation failed: (-2147352571, 'Type mismatch.', None, 8)
+SolidWorks SaveAs3 returned a non-success value for clamp_jaw.sldprt, but the file exists and was accepted.
+Concentric mate attempt raised an exception: (-2147352571, 'Type mismatch.', None, 8)
+Supplemental plane mate attempt raised an exception: (-2147352571, 'Type mismatch.', None, 8)
+SolidWorks SaveAs3 returned a non-success value for torsion_machine_assembly.sldasm, but the file exists and was accepted.
+SolidWorks SaveAs3 returned a non-success value for assembly.step, but the file exists and was accepted.
+Assembly was created but basic mate creation failed.
+Assembly diagnostics suggest one or more components may still be floating or under-constrained.
+SolidWorks SaveAs3 returned a non-success value for shaft_review.pdf, but the PDF file exists and was accepted.
+SolidWorks SaveAs3 returned a non-success value for clamp_review.pdf, but the PDF file exists and was accepted.
+SolidWorks SaveAs3 returned a non-success value for assembly_review.pdf, but the PDF file exists and was accepted.

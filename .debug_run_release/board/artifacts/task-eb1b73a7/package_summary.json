@@ -1,0 +1,210 @@
+{
+  "summary_format": "review_release_package_v1.3",
+  "review_bundle_version": "1.3",
+  "generated_native_files": [
+    "main_torsion_shaft.sldprt",
+    "clamp_jaw.sldprt",
+    "torsion_machine_assembly.sldasm"
+  ],
+  "native_cad_files": [
+    "main_torsion_shaft.sldprt",
+    "clamp_jaw.sldprt",
+    "torsion_machine_assembly.sldasm"
+  ],
+  "exported_neutral_files": [
+    "assembly.step"
+  ],
+  "neutral_review_files": [
+    "assembly.step"
+  ],
+  "checker_status": "SAFE",
+  "assembly_status": "full_basic_mate",
+  "mate_attempted": true,
+  "mate_succeeded": true,
+  "mate_count": 2,
+  "floating_components_detected": false,
+  "post_mate_verification_run": true,
+  "floating_component_details": [],
+  "underconstrained_component_hints": [],
+  "mate_attempt_summary": {
+    "attempted": 2,
+    "succeeded": 2,
+    "failed": 0
+  },
+  "mate_failure_summary": [],
+  "repair_attempted": false,
+  "repair_succeeded": false,
+  "pdf_export_attempted": false,
+  "pdf_export_succeeded": false,
+  "pdf_files": [],
+  "pdf_review_files": [],
+  "pdf_export_status": "pdf_export_not_available",
+  "pdf_export_warnings": [
+    {
+      "code": "PDF_EXPORT_NOT_AVAILABLE",
+      "severity": "info",
+      "message": "PDF review export is optional in milestone 1.2 and was not available in the fake CAD runner.",
+      "source": "fake_cad_runner",
+      "related_artifact": "torsion_machine_assembly.sldasm"
+    }
+  ],
+  "pdf_limitations": [
+    "PDF review export is optional in the current policy and was not available in the fake CAD runner."
+  ],
+  "pdf_runtime_notes": [
+    "Fake CAD runner reports PDF export metadata deterministically for tests."
+  ],
+  "pdf_export_summary": {
+    "attempted": false,
+    "succeeded": false,
+    "status": "pdf_export_not_available",
+    "expected_files": [
+      "assembly_review.pdf",
+      "shaft_review.pdf",
+      "clamp_review.pdf"
+    ],
+    "generated_files": [],
+    "missing_files": [
+      "assembly_review.pdf",
+      "shaft_review.pdf",
+      "clamp_review.pdf"
+    ]
+  },
+  "pdf_quality_notes": [
+    "PDF export is optional in the current policy and is not available in this environment.",
+    "PDF review export is optional in the current policy and was not available in the fake CAD runner.",
+    "PDF review export is optional in milestone 1.2 and was not available in the fake CAD runner.",
+    "Fake CAD runner reports PDF export metadata deterministically for tests."
+  ],
+  "post_mate_validation_status": "passed",
+  "release_readiness": "release_ready",
+  "warnings": [
+    {
+      "code": "PDF_EXPORT_NOT_IMPLEMENTED",
+      "severity": "info",
+      "message": "PDF export is not implemented in milestone 1.0; review package currently includes native CAD and STEP only.",
+      "source": "fake_cad_runner",
+      "related_artifact": "torsion_machine_assembly.sldasm"
+    }
+  ],
+  "warning_severity_summary": {
+    "info_count": 1,
+    "warning_count": 0,
+    "blocking_warning_count": 0,
+    "has_blocking_warning": false
+  },
+  "release_blockers": [],
+  "failed_mate_details": [],
+  "floating_component_hints": [],
+  "diagnostics_refs": {
+    "check_report": "check_report.json",
+    "cad_manifest": "cad_manifest.json",
+    "runner_stdout_log": "runner_stdout.log",
+    "runner_stderr_log": "runner_stderr.log"
+  },
+  "engineering_summary": {
+    "checker_status": "SAFE",
+    "checked_at": "2026-03-21T16:19:15.176677+00:00",
+    "safety_factor": 32.51548396465436
+  },
+  "assembly_quality_summary": {
+    "assembly_status": "full_basic_mate",
+    "mate_attempted": true,
+    "mate_succeeded": true,
+    "mate_count": 2,
+    "floating_components_detected": false,
+    "post_mate_validation_status": "passed",
+    "release_readiness": "release_ready",
+    "repair_attempted": false,
+    "repair_succeeded": false
+  },
+  "release_governance_summary": {
+    "release_readiness": "release_ready",
+    "release_blockers": [],
+    "has_blocking_warning": false,
+    "post_mate_validation_status": "passed"
+  },
+  "bom_summary": {
+    "bom_path": "bom.csv",
+    "row_count": 3,
+    "fields_present": [
+      "part_name",
+      "file_name",
+      "quantity",
+      "type",
+      "material",
+      "classification",
+      "revision",
+      "source",
+      "generated_by",
+      "notes"
+    ],
+    "part_row_count": 2,
+    "assembly_row_count": 1,
+    "missing_metadata_row_count": 3
+  },
+  "bom_row_count": 3,
+  "bom_fields_present": [
+    "part_name",
+    "file_name",
+    "quantity",
+    "type",
+    "material",
+    "classification",
+    "revision",
+    "source",
+    "generated_by",
+    "notes"
+  ],
+  "bom_quality_notes": [
+    "Material metadata remains unknown for one or more BOM rows because no authoritative material source is available.",
+    "Revision metadata remains unknown for one or more BOM rows because no revision control source is connected yet."
+  ],
+  "missing_bom_metadata": [
+    {
+      "part_name": "main_torsion_shaft",
+      "file_name": "main_torsion_shaft.sldprt",
+      "missing_fields": [
+        "material",
+        "revision"
+      ]
+    },
+    {
+      "part_name": "clamp_jaw",
+      "file_name": "clamp_jaw.sldprt",
+      "missing_fields": [
+        "material",
+        "revision"
+      ]
+    },
+    {
+      "part_name": "torsion_machine_assembly",
+      "file_name": "torsion_machine_assembly.sldasm",
+      "missing_fields": [
+        "material",
+        "revision"
+      ]
+    }
+  ],
+  "packet_files": {
+    "summary": "summary.md",
+    "package_summary": "package_summary.json",
+    "approval_packet": "approval_packet.json",
+    "release_packet": "release_packet.json"
+  },
+  "known_limitations": [
+    "PDF review export remains optional in milestone 1.3 and does not block release by default.",
+    "Material metadata remains unknown for one or more BOM rows because no authoritative material source is available.",
+    "Revision metadata remains unknown for one or more BOM rows because no revision control source is connected yet.",
+    "PDF review export is optional in the current policy and was not available in the fake CAD runner.",
+    "PDF export is not implemented in milestone 1.0; review package currently includes native CAD and STEP only.",
+    "PDF review export is optional in milestone 1.2 and was not available in the fake CAD runner."
+  ],
+  "timestamps": {
+    "checked_at": "2026-03-21T16:19:15.176677+00:00",
+    "cad_generated_at": "2026-01-01T00:00:00+00:00",
+    "packaged_at": "2026-03-21T16:19:15.217298+00:00"
+  },
+  "bom_file": "bom.csv",
+  "summary_path": "package_summary.json"
+}

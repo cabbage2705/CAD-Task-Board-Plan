@@ -1,0 +1,184 @@
+{
+  "packet_type": "release_packet_v1.0",
+  "package_identity": {
+    "task_id": "task-eb1b73a7",
+    "title": "debug",
+    "artifact_root": "task-eb1b73a7"
+  },
+  "checker_status": "SAFE",
+  "native_cad_files": [
+    "main_torsion_shaft.sldprt",
+    "clamp_jaw.sldprt",
+    "torsion_machine_assembly.sldasm"
+  ],
+  "review_files": [
+    "assembly.step"
+  ],
+  "pdf_review_files": [],
+  "pdf_export_status": "pdf_export_not_available",
+  "pdf_limitations": [
+    "PDF review export is optional in the current policy and was not available in the fake CAD runner."
+  ],
+  "pdf_quality_notes": [
+    "PDF export is optional in the current policy and is not available in this environment.",
+    "PDF review export is optional in the current policy and was not available in the fake CAD runner.",
+    "PDF review export is optional in milestone 1.2 and was not available in the fake CAD runner.",
+    "Fake CAD runner reports PDF export metadata deterministically for tests."
+  ],
+  "bom_path": "C:\\Users\\Windows 11 Home\\Desktop\\New folder\\.debug_run_release\\board\\artifacts\\task-eb1b73a7\\bom.csv",
+  "bom_summary": {
+    "bom_path": "bom.csv",
+    "row_count": 3,
+    "fields_present": [
+      "part_name",
+      "file_name",
+      "quantity",
+      "type",
+      "material",
+      "classification",
+      "revision",
+      "source",
+      "generated_by",
+      "notes"
+    ],
+    "part_row_count": 2,
+    "assembly_row_count": 1,
+    "missing_metadata_row_count": 3
+  },
+  "bom_quality_notes": [
+    "Material metadata remains unknown for one or more BOM rows because no authoritative material source is available.",
+    "Revision metadata remains unknown for one or more BOM rows because no revision control source is connected yet."
+  ],
+  "missing_bom_metadata": [
+    {
+      "part_name": "main_torsion_shaft",
+      "file_name": "main_torsion_shaft.sldprt",
+      "missing_fields": [
+        "material",
+        "revision"
+      ]
+    },
+    {
+      "part_name": "clamp_jaw",
+      "file_name": "clamp_jaw.sldprt",
+      "missing_fields": [
+        "material",
+        "revision"
+      ]
+    },
+    {
+      "part_name": "torsion_machine_assembly",
+      "file_name": "torsion_machine_assembly.sldasm",
+      "missing_fields": [
+        "material",
+        "revision"
+      ]
+    }
+  ],
+  "review_bundle_files": {
+    "summary": "summary.md",
+    "package_summary": "package_summary.json",
+    "approval_packet": "approval_packet.json",
+    "bom": "bom.csv",
+    "release_packet": "release_packet.json"
+  },
+  "assembly_status": "full_basic_mate",
+  "floating_components_detected": false,
+  "floating_component_details": [],
+  "mate_diagnostics": {
+    "mate_attempted": true,
+    "mate_succeeded": true,
+    "mate_count": 2,
+    "floating_components_detected": 0,
+    "post_mate_validation_status": "passed",
+    "failed_mate_details": [],
+    "mate_attempt_summary": {
+      "attempted": 2,
+      "succeeded": 2,
+      "failed": 0
+    },
+    "mate_failure_summary": [],
+    "floating_component_hints": [],
+    "floating_component_details": [],
+    "underconstrained_component_hints": [],
+    "repair_attempted": false,
+    "repair_succeeded": false
+  },
+  "warnings": [
+    {
+      "code": "PDF_EXPORT_NOT_IMPLEMENTED",
+      "severity": "info",
+      "message": "PDF export is not implemented in milestone 1.0; review package currently includes native CAD and STEP only.",
+      "source": "fake_cad_runner",
+      "related_artifact": "torsion_machine_assembly.sldasm"
+    }
+  ],
+  "warning_severity_summary": {
+    "info_count": 1,
+    "warning_count": 0,
+    "blocking_warning_count": 0,
+    "has_blocking_warning": false
+  },
+  "release_blockers": [],
+  "diagnostics_refs": {
+    "check_report": "check_report.json",
+    "cad_manifest": "cad_manifest.json",
+    "runner_stdout_log": "runner_stdout.log",
+    "runner_stderr_log": "runner_stderr.log"
+  },
+  "assembly_quality_summary": {
+    "assembly_status": "full_basic_mate",
+    "mate_attempted": true,
+    "mate_succeeded": true,
+    "mate_count": 2,
+    "floating_components_detected": false,
+    "post_mate_validation_status": "passed",
+    "release_readiness": "release_ready",
+    "repair_attempted": false,
+    "repair_succeeded": false
+  },
+  "post_mate_validation_status": "passed",
+  "mate_attempt_summary": {
+    "attempted": 2,
+    "succeeded": 2,
+    "failed": 0
+  },
+  "mate_failure_summary": [],
+  "repair_attempted": false,
+  "repair_succeeded": false,
+  "release_readiness": "release_ready",
+  "release_classification": "release_ready",
+  "timestamps": {
+    "checked_at": "2026-03-21T16:19:15.176677+00:00",
+    "cad_generated_at": "2026-01-01T00:00:00+00:00",
+    "packaged_at": "2026-03-21T16:19:15.217298+00:00",
+    "release_packet_created_at": "2026-01-01T00:00:00+00:00"
+  },
+  "artifact_paths": {
+    "shaft_path": "C:\\Users\\Windows 11 Home\\Desktop\\New folder\\.debug_run_release\\board\\artifacts\\task-eb1b73a7\\main_torsion_shaft.sldprt",
+    "clamp_path": "C:\\Users\\Windows 11 Home\\Desktop\\New folder\\.debug_run_release\\board\\artifacts\\task-eb1b73a7\\clamp_jaw.sldprt",
+    "assembly_path": "C:\\Users\\Windows 11 Home\\Desktop\\New folder\\.debug_run_release\\board\\artifacts\\task-eb1b73a7\\torsion_machine_assembly.sldasm",
+    "approval_packet_path": "C:\\Users\\Windows 11 Home\\Desktop\\New folder\\.debug_run_release\\board\\artifacts\\task-eb1b73a7\\approval_packet.json",
+    "release_packet_path": "C:\\Users\\Windows 11 Home\\Desktop\\New folder\\.debug_run_release\\board\\artifacts\\task-eb1b73a7\\release_packet.json",
+    "package_summary_path": "C:\\Users\\Windows 11 Home\\Desktop\\New folder\\.debug_run_release\\board\\artifacts\\task-eb1b73a7\\package_summary.json",
+    "cad_manifest_path": "C:\\Users\\Windows 11 Home\\Desktop\\New folder\\.debug_run_release\\board\\artifacts\\task-eb1b73a7\\cad_manifest.json",
+    "summary_path": "C:\\Users\\Windows 11 Home\\Desktop\\New folder\\.debug_run_release\\board\\artifacts\\task-eb1b73a7\\summary.md"
+  },
+  "step_path": "C:\\Users\\Windows 11 Home\\Desktop\\New folder\\.debug_run_release\\board\\artifacts\\task-eb1b73a7\\assembly.step",
+  "release_decision_basis": {
+    "assembly_status": "full_basic_mate",
+    "post_mate_validation_status": "passed",
+    "warning_severity_summary": {
+      "info_count": 1,
+      "warning_count": 0,
+      "blocking_warning_count": 0,
+      "has_blocking_warning": false
+    },
+    "release_blockers": [],
+    "release_readiness": "release_ready",
+    "floating_components_detected": false,
+    "post_mate_verification_run": true,
+    "repair_attempted": false,
+    "repair_succeeded": false
+  }
+}

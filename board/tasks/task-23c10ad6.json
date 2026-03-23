@@ -1,0 +1,87 @@
+{
+  "task_id": "task-23c10ad6",
+  "title": "Torsion machine basic set",
+  "user_goal": "T\u1ea1o shaft, clamp jaw, assembly, STEP, BOM v\u00e0 review package",
+  "status": "done",
+  "owner_agent": "manager",
+  "current_step": "completed_review_package",
+  "required_inputs": [
+    "overall dimensions",
+    "material",
+    "key constraints"
+  ],
+  "missing_inputs": [],
+  "artifacts": [
+    "board/artifacts/task-23c10ad6/spec.json",
+    "board/artifacts/task-23c10ad6/check_report.json",
+    "board/artifacts/task-23c10ad6/main_torsion_shaft.sldprt",
+    "board/artifacts/task-23c10ad6/clamp_jaw.sldprt",
+    "board/artifacts/task-23c10ad6/torsion_machine_assembly.sldasm",
+    "board/artifacts/task-23c10ad6/assembly.step",
+    "board/artifacts/task-23c10ad6/cad_manifest.json",
+    "board/artifacts/task-23c10ad6/bom.csv",
+    "board/artifacts/task-23c10ad6/package_summary.json",
+    "board/artifacts/task-23c10ad6/summary.md",
+    "board/artifacts/task-23c10ad6/approval_packet.json"
+  ],
+  "handoff_history": [
+    {
+      "timestamp": "2026-03-21T18:10:13.877359+00:00",
+      "event_type": "handoff",
+      "task_id": "task-23c10ad6",
+      "from_agent": "manager",
+      "to_agent": "planner",
+      "from_status": "inbox",
+      "to_status": "planning",
+      "current_step": "planner_breakdown",
+      "note": "Manager started the automated run loop and handed the task to planner."
+    },
+    {
+      "timestamp": "2026-03-21T18:10:13.888196+00:00",
+      "event_type": "handoff",
+      "task_id": "task-23c10ad6",
+      "from_agent": "planner",
+      "to_agent": "checker",
+      "from_status": "planning",
+      "to_status": "engineering_check",
+      "current_step": "engineering_review",
+      "note": "Planner created spec.json and handed the task to checker."
+    },
+    {
+      "timestamp": "2026-03-21T18:10:13.906950+00:00",
+      "event_type": "handoff",
+      "task_id": "task-23c10ad6",
+      "from_agent": "checker",
+      "to_agent": "cad_executor",
+      "from_status": "engineering_check",
+      "to_status": "cad_execution",
+      "current_step": "cad_modeling",
+      "note": "Checker marked the task SAFE and handed it to cad_executor."
+    },
+    {
+      "timestamp": "2026-03-21T18:10:33.881272+00:00",
+      "event_type": "handoff",
+      "task_id": "task-23c10ad6",
+      "from_agent": "cad_executor",
+      "to_agent": "qa_docs",
+      "from_status": "cad_execution",
+      "to_status": "qa_review",
+      "current_step": "qa_and_documentation",
+      "note": "cad_executor produced execution artifacts and handed the task to qa_docs."
+    },
+    {
+      "timestamp": "2026-03-21T18:10:33.907071+00:00",
+      "event_type": "handoff",
+      "task_id": "task-23c10ad6",
+      "from_agent": "qa_docs",
+      "to_agent": "manager",
+      "from_status": "qa_review",
+      "to_status": "done",
+      "current_step": "completed_review_package",
+      "note": "qa_docs created a review-only package and completed the task."
+    }
+  ],
+  "approval_required": false,
+  "last_error": "",
+  "retry_count": 0
+}

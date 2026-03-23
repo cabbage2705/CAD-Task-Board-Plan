@@ -1,0 +1,28 @@
+SolidWorks SaveAs3 returned a non-success value for crank_disk.SLDPRT, but the file exists and was accepted.
+Detailed connecting rod path failed and runner fell back to the stable clamp-like geometry path: SolidWorks failed to extrude the detailed connecting rod profile.
+Native slider-crank connecting rod currently reuses the stable clamp-like part path; big-end and small-end detail are deferred to a later geometry hardening pass.
+Reference axis ClampMateAxis creation failed: No supported reference-axis creation API was available on the current SolidWorks COM object.
+SolidWorks SaveAs3 returned a non-success value for connecting_rod.SLDPRT, but the file exists and was accepted.
+SolidWorks SaveAs3 returned a non-success value for slider_block.SLDPRT, but the file exists and was accepted.
+Supplemental plane mate selection failed for first component on Front Plane: Front Plane@crank_disk<1>@slider_crank_assembly: returned False
+Supplemental plane mate selection failed for second component on Front Plane: Front Plane@connecting_rod<1>@slider_crank_assembly: returned False
+Supplemental plane mate could not be attempted because the requested assembly planes were not selectable.
+Supplemental plane mate selection failed for first component on Right Plane: Right Plane@crank_disk<1>@slider_crank_assembly: returned False
+Supplemental plane mate selection failed for second component on Right Plane: Right Plane@connecting_rod<1>@slider_crank_assembly: returned False
+Supplemental plane mate selection failed for first component on Front Plane: Front Plane@connecting_rod<1>@slider_crank_assembly: returned False
+Supplemental plane mate selection failed for second component on Front Plane: Front Plane@slider_block<1>@slider_crank_assembly: returned False
+Supplemental plane mate could not be attempted because the requested assembly planes were not selectable.
+Supplemental plane mate selection failed for first component on Right Plane: Right Plane@connecting_rod<1>@slider_crank_assembly: returned False
+Supplemental plane mate selection failed for second component on Right Plane: Right Plane@slider_block<1>@slider_crank_assembly: returned False
+Initial slider-crank in-memory mate pass did not produce a usable selection context; runner will attempt a save-and-reopen repair.
+SolidWorks SaveAs3 returned a non-success value for slider_crank_assembly.SLDASM, but the file exists and was accepted.
+Slider-crank save-and-reopen repair produced assembly status partial_alignment_only with mate_count=2.
+Native slider-crank generator currently uses conservative plane-only assembly mates; kinematic crank-pin and slider-guide joints are not fully implemented yet.
+SolidWorks SaveAs3 returned a non-success value for slider_crank_assembly.SLDASM, but the file exists and was accepted.
+SolidWorks SaveAs3 returned a non-success value for assembly.step, but the file exists and was accepted.
+Slider-crank assembly created but only partial alignment was achieved.
+Slider-crank diagnostics suggest one or more components may still be floating or under-constrained.
+SolidWorks SaveAs3 returned a non-success value for crank_review.pdf, but the PDF file exists and was accepted.
+SolidWorks SaveAs3 returned a non-success value for rod_review.pdf, but the PDF file exists and was accepted.
+SolidWorks SaveAs3 returned a non-success value for slider_review.pdf, but the PDF file exists and was accepted.
+SolidWorks SaveAs3 returned a non-success value for assembly_review.pdf, but the PDF file exists and was accepted.

@@ -1,0 +1,437 @@
+{
+  "runner_name": "local_cad_runner",
+  "backend_type": "solidworks_pywin32",
+  "created_at": "2026-03-22T17:59:08.747645+00:00",
+  "status": "SUCCESS",
+  "generated_files": [
+    "crank_disk.sldprt",
+    "connecting_rod.sldprt",
+    "slider_block.sldprt",
+    "slider_crank_assembly.sldasm"
+  ],
+  "shaft_file": "crank_disk.sldprt",
+  "clamp_file": "connecting_rod.sldprt",
+  "assembly_file": "slider_crank_assembly.sldasm",
+  "parameters_used": {
+    "mechanism": {
+      "mechanism_type": "slider_crank"
+    },
+    "crank_disk": {
+      "part_name": "crank_disk",
+      "crank_radius_mm": 40.0,
+      "crank_thickness_mm": 12.0,
+      "bore_diameter_mm": 8.0,
+      "pin_diameter_mm": 12.0
+    },
+    "connecting_rod": {
+      "part_name": "connecting_rod",
+      "rod_length_mm": 140.0,
+      "rod_width_mm": 24.0,
+      "rod_thickness_mm": 12.0,
+      "big_end_diameter_mm": 24.0,
+      "small_end_diameter_mm": 18.0
+    },
+    "slider_block": {
+      "part_name": "slider_block",
+      "slider_length_mm": 70.0,
+      "slider_width_mm": 45.0,
+      "slider_thickness_mm": 24.0,
+      "pin_hole_diameter_mm": 12.0
+    },
+    "assembly": {
+      "assembly_name": "slider_crank_assembly",
+      "mate_strategy": "basic_alignment"
+    }
+  },
+  "mate_attempted": true,
+  "mate_succeeded": true,
+  "mate_count": 2,
+  "floating_components_detected": 1,
+  "post_mate_verification_run": true,
+  "floating_component_details": [
+    {
+      "component_name": "connecting_rod",
+      "reason": "Only a subset of planned mates succeeded.",
+      "evidence": "Assembly slider_crank_assembly reached partial_alignment_only and review package remains constrained only by basic alignment.",
+      "suggested_fix": "Inspect plane/concentric references and rerun a controlled mate repair attempt."
+    }
+  ],
+  "underconstrained_component_hints": [
+    "connecting_rod may remain partially floating because only a subset of mates succeeded.",
+    {
+      "component_name": "slider_crank_assembly",
+      "hint": "Assembly may still allow limited motion during review because only basic alignment was achieved."
+    }
+  ],
+  "mate_attempt_summary": {
+    "attempted": 2,
+    "succeeded": 2,
+    "failed": 0
+  },
+  "mate_failure_summary": [],
+  "repair_attempted": true,
+  "repair_succeeded": false,
+  "pdf_export_attempted": true,
+  "pdf_export_succeeded": true,
+  "pdf_files": [
+    "crank_review.pdf",
+    "rod_review.pdf",
+    "slider_review.pdf",
+    "assembly_review.pdf"
+  ],
+  "pdf_export_status": "full_pdf_package",
+  "pdf_export_warnings": [
+    {
+      "code": "PDF_SAVE_RETURN_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for crank_review.pdf, but the PDF file exists and was accepted.",
+      "source": "local_cad_runner",
+      "related_artifact": "crank_review.pdf"
+    },
+    {
+      "code": "PDF_SAVE_RETURN_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for rod_review.pdf, but the PDF file exists and was accepted.",
+      "source": "local_cad_runner",
+      "related_artifact": "rod_review.pdf"
+    },
+    {
+      "code": "PDF_SAVE_RETURN_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for slider_review.pdf, but the PDF file exists and was accepted.",
+      "source": "local_cad_runner",
+      "related_artifact": "slider_review.pdf"
+    },
+    {
+      "code": "PDF_SAVE_RETURN_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for assembly_review.pdf, but the PDF file exists and was accepted.",
+      "source": "local_cad_runner",
+      "related_artifact": "assembly_review.pdf"
+    }
+  ],
+  "pdf_limitations": [],
+  "pdf_runtime_notes": [
+    "SolidWorks SaveAs3 reported a non-success return value for crank review PDF, but the generated PDF file exists.",
+    "SolidWorks SaveAs3 reported a non-success return value for clamp review PDF, but the generated PDF file exists.",
+    "SolidWorks SaveAs3 reported a non-success return value for slider review PDF, but the generated PDF file exists.",
+    "SolidWorks SaveAs3 reported a non-success return value for slider-crank assembly review PDF, but the generated PDF file exists."
+  ],
+  "post_mate_validation_status": "warning",
+  "release_readiness": "review_only",
+  "release_blockers": [
+    "ASSEMBLY_ALIGNMENT_INCOMPLETE",
+    "POST_MATE_VALIDATION_WARNING",
+    "FLOATING_COMPONENTS_PRESENT",
+    "MATE_REPAIR_FAILED"
+  ],
+  "assembly_status": "partial_alignment_only",
+  "warnings": [
+    {
+      "code": "SAVE_RETURN_VALUE_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for crank_disk.sldprt, but the file exists and was accepted.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Detailed connecting rod path failed and runner fell back to the stable clamp-like geometry path: SolidWorks failed to extrude the detailed connecting rod profile.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Native slider-crank connecting rod currently reuses the stable clamp-like part path; big-end and small-end detail are deferred to a later geometry hardening pass.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "REFERENCE_AXIS_WARNING",
+      "severity": "warning",
+      "message": "Reference axis ClampMateAxis creation failed: No supported reference-axis creation API was available on the current SolidWorks COM object.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SAVE_RETURN_VALUE_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for connecting_rod.sldprt, but the file exists and was accepted.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SAVE_RETURN_VALUE_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for slider_block.sldprt, but the file exists and was accepted.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SUPPLEMENTAL_MATE_WARNING",
+      "severity": "warning",
+      "message": "Supplemental plane mate selection failed for first component on Front Plane: Front Plane@crank_disk<1>@slider_crank_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SUPPLEMENTAL_MATE_WARNING",
+      "severity": "warning",
+      "message": "Supplemental plane mate selection failed for second component on Front Plane: Front Plane@connecting_rod<1>@slider_crank_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SUPPLEMENTAL_MATE_WARNING",
+      "severity": "warning",
+      "message": "Supplemental plane mate could not be attempted because the requested assembly planes were not selectable.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SUPPLEMENTAL_MATE_WARNING",
+      "severity": "warning",
+      "message": "Supplemental plane mate selection failed for first component on Right Plane: Right Plane@crank_disk<1>@slider_crank_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SUPPLEMENTAL_MATE_WARNING",
+      "severity": "warning",
+      "message": "Supplemental plane mate selection failed for second component on Right Plane: Right Plane@connecting_rod<1>@slider_crank_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SUPPLEMENTAL_MATE_WARNING",
+      "severity": "warning",
+      "message": "Supplemental plane mate selection failed for first component on Front Plane: Front Plane@connecting_rod<1>@slider_crank_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SUPPLEMENTAL_MATE_WARNING",
+      "severity": "warning",
+      "message": "Supplemental plane mate selection failed for second component on Front Plane: Front Plane@slider_block<1>@slider_crank_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SUPPLEMENTAL_MATE_WARNING",
+      "severity": "warning",
+      "message": "Supplemental plane mate could not be attempted because the requested assembly planes were not selectable.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SUPPLEMENTAL_MATE_WARNING",
+      "severity": "warning",
+      "message": "Supplemental plane mate selection failed for first component on Right Plane: Right Plane@connecting_rod<1>@slider_crank_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SUPPLEMENTAL_MATE_WARNING",
+      "severity": "warning",
+      "message": "Supplemental plane mate selection failed for second component on Right Plane: Right Plane@slider_block<1>@slider_crank_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Initial slider-crank in-memory mate pass did not produce a usable selection context; runner will attempt a save-and-reopen repair.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SAVE_RETURN_VALUE_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for slider_crank_assembly.sldasm, but the file exists and was accepted.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Slider-crank save-and-reopen repair produced assembly status partial_alignment_only with mate_count=2.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Native slider-crank generator currently uses conservative plane-only assembly mates; kinematic crank-pin and slider-guide joints are not fully implemented yet.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SAVE_RETURN_VALUE_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for slider_crank_assembly.sldasm, but the file exists and was accepted.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SAVE_RETURN_VALUE_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for assembly.step, but the file exists and was accepted.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "ASSEMBLY_PARTIAL_ALIGNMENT",
+      "severity": "warning",
+      "message": "Slider-crank assembly created but only partial alignment was achieved.",
+      "source": "local_cad_runner",
+      "related_artifact": "slider_crank_assembly.sldasm"
+    },
+    {
+      "code": "FLOATING_COMPONENTS_PRESENT",
+      "severity": "warning",
+      "message": "Slider-crank diagnostics suggest one or more components may still be floating or under-constrained.",
+      "source": "local_cad_runner",
+      "related_artifact": "slider_crank_assembly.sldasm"
+    },
+    {
+      "code": "PDF_SAVE_RETURN_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for crank_review.pdf, but the PDF file exists and was accepted.",
+      "source": "local_cad_runner",
+      "related_artifact": "crank_review.pdf"
+    },
+    {
+      "code": "PDF_SAVE_RETURN_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for rod_review.pdf, but the PDF file exists and was accepted.",
+      "source": "local_cad_runner",
+      "related_artifact": "rod_review.pdf"
+    },
+    {
+      "code": "PDF_SAVE_RETURN_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for slider_review.pdf, but the PDF file exists and was accepted.",
+      "source": "local_cad_runner",
+      "related_artifact": "slider_review.pdf"
+    },
+    {
+      "code": "PDF_SAVE_RETURN_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for assembly_review.pdf, but the PDF file exists and was accepted.",
+      "source": "local_cad_runner",
+      "related_artifact": "assembly_review.pdf"
+    }
+  ],
+  "warning_severity_summary": {
+    "info_count": 0,
+    "warning_count": 28,
+    "blocking_warning_count": 0,
+    "has_blocking_warning": false
+  },
+  "failed_mate_details": [],
+  "floating_component_hints": [
+    "connecting_rod may remain partially floating because only a subset of mates succeeded.",
+    "slider_crank_assembly may still allow limited component motion during review."
+  ],
+  "exported_files": [
+    "assembly.step"
+  ],
+  "stdout_log": "runner_stdout.log",
+  "stderr_log": "runner_stderr.log",
+  "output_file": "crank_disk.sldprt",
+  "mechanism_type": "slider_crank",
+  "save_results": {
+    "crank_disk": {
+      "save_return_value": false,
+      "output_size_bytes": 72387,
+      "pdf_export": {
+        "attempted": true,
+        "succeeded": true,
+        "file": "crank_review.pdf",
+        "warnings": [
+          {
+            "code": "PDF_SAVE_RETURN_WARNING",
+            "severity": "warning",
+            "message": "SolidWorks SaveAs3 returned a non-success value for crank_review.pdf, but the PDF file exists and was accepted.",
+            "source": "local_cad_runner",
+            "related_artifact": "crank_review.pdf"
+          }
+        ],
+        "limitations": [],
+        "runtime_note": "SolidWorks SaveAs3 reported a non-success return value for crank review PDF, but the generated PDF file exists."
+      }
+    },
+    "connecting_rod": {
+      "save_return_value": false,
+      "output_size_bytes": 61139,
+      "pdf_export": {
+        "attempted": true,
+        "succeeded": true,
+        "file": "rod_review.pdf",
+        "warnings": [
+          {
+            "code": "PDF_SAVE_RETURN_WARNING",
+            "severity": "warning",
+            "message": "SolidWorks SaveAs3 returned a non-success value for rod_review.pdf, but the PDF file exists and was accepted.",
+            "source": "local_cad_runner",
+            "related_artifact": "rod_review.pdf"
+          }
+        ],
+        "limitations": [],
+        "runtime_note": "SolidWorks SaveAs3 reported a non-success return value for clamp review PDF, but the generated PDF file exists."
+      },
+      "geometry_mode": "stable_fallback",
+      "fallback_reason": "SolidWorks failed to extrude the detailed connecting rod profile."
+    },
+    "slider_block": {
+      "save_return_value": false,
+      "output_size_bytes": 55884,
+      "pdf_export": {
+        "attempted": true,
+        "succeeded": true,
+        "file": "slider_review.pdf",
+        "warnings": [
+          {
+            "code": "PDF_SAVE_RETURN_WARNING",
+            "severity": "warning",
+            "message": "SolidWorks SaveAs3 returned a non-success value for slider_review.pdf, but the PDF file exists and was accepted.",
+            "source": "local_cad_runner",
+            "related_artifact": "slider_review.pdf"
+          }
+        ],
+        "limitations": [],
+        "runtime_note": "SolidWorks SaveAs3 reported a non-success return value for slider review PDF, but the generated PDF file exists."
+      }
+    },
+    "assembly": {
+      "mate_attempted": true,
+      "mate_succeeded": true,
+      "mate_count": 2,
+      "failed_mate_details": [],
+      "repair_attempted": true,
+      "repair_succeeded": false,
+      "assembly_file": {
+        "save_return_value": false,
+        "output_size_bytes": 74408
+      },
+      "step_file": {
+        "save_return_value": false,
+        "output_size_bytes": 77407
+      },
+      "pdf_export": {
+        "attempted": true,
+        "succeeded": true,
+        "file": "assembly_review.pdf",
+        "warnings": [
+          {
+            "code": "PDF_SAVE_RETURN_WARNING",
+            "severity": "warning",
+            "message": "SolidWorks SaveAs3 returned a non-success value for assembly_review.pdf, but the PDF file exists and was accepted.",
+            "source": "local_cad_runner",
+            "related_artifact": "assembly_review.pdf"
+          }
+        ],
+        "limitations": [],
+        "runtime_note": "SolidWorks SaveAs3 reported a non-success return value for slider-crank assembly review PDF, but the generated PDF file exists."
+      }
+    }
+  },
+  "geometry_modes": {
+    "crank_disk": "detailed_native",
+    "connecting_rod": "stable_fallback",
+    "slider_block": "detailed_native"
+  },
+  "assembly_repair_summary": {
+    "mate_execution_mode": "plane_only_with_save_reopen_repair",
+    "repair_attempted": true,
+    "repair_succeeded": false
+  },
+  "generated_file_roles": {
+    "primary_part": "crank_disk.sldprt",
+    "secondary_part": "connecting_rod.sldprt",
+    "additional_part_files": [
+      "slider_block.sldprt"
+    ],
+    "assembly": "slider_crank_assembly.sldasm"
+  }
+}

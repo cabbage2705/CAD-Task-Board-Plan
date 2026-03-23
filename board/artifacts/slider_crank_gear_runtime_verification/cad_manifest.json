@@ -1,0 +1,770 @@
+{
+  "runner_name": "local_cad_runner",
+  "backend_type": "solidworks_pywin32",
+  "created_at": "2026-03-22T14:29:16.675297+00:00",
+  "status": "SUCCESS",
+  "generated_files": [
+    "crank_disk.SLDPRT",
+    "connecting_rod.SLDPRT",
+    "slider_block.SLDPRT",
+    "driver_gear.SLDPRT",
+    "idler_gear.SLDPRT",
+    "output_gear.SLDPRT",
+    "slider_crank_gear_train_assembly.SLDASM"
+  ],
+  "shaft_file": "crank_disk.SLDPRT",
+  "clamp_file": "connecting_rod.SLDPRT",
+  "assembly_file": "slider_crank_gear_train_assembly.SLDASM",
+  "parameters_used": {
+    "mechanism": {
+      "mechanism_type": "slider_crank_with_gear_train"
+    },
+    "crank_disk": {
+      "part_name": "crank_disk",
+      "crank_radius_mm": 40.0,
+      "crank_thickness_mm": 12.0,
+      "bore_diameter_mm": 8.0,
+      "pin_diameter_mm": 12.0
+    },
+    "connecting_rod": {
+      "part_name": "connecting_rod",
+      "rod_length_mm": 140.0,
+      "rod_width_mm": 24.0,
+      "rod_thickness_mm": 12.0,
+      "big_end_diameter_mm": 24.0,
+      "small_end_diameter_mm": 18.0
+    },
+    "slider_block": {
+      "part_name": "slider_block",
+      "slider_length_mm": 70.0,
+      "slider_width_mm": 45.0,
+      "slider_thickness_mm": 24.0,
+      "pin_hole_diameter_mm": 12.0
+    },
+    "driver_gear": {
+      "part_name": "driver_gear",
+      "pitch_diameter_mm": 90.0,
+      "thickness_mm": 12.0,
+      "bore_diameter_mm": 12.0,
+      "tooth_count": 30.0
+    },
+    "idler_gear": {
+      "part_name": "idler_gear",
+      "pitch_diameter_mm": 60.0,
+      "thickness_mm": 12.0,
+      "bore_diameter_mm": 10.0,
+      "tooth_count": 20.0
+    },
+    "output_gear": {
+      "part_name": "output_gear",
+      "pitch_diameter_mm": 120.0,
+      "thickness_mm": 14.0,
+      "bore_diameter_mm": 14.0,
+      "tooth_count": 40.0
+    },
+    "assembly": {
+      "assembly_name": "slider_crank_gear_train_assembly",
+      "mate_strategy": "basic_alignment",
+      "driver_to_idler_center_distance_mm": 75.0,
+      "idler_to_output_center_distance_mm": 90.0
+    }
+  },
+  "mate_attempted": true,
+  "mate_succeeded": true,
+  "mate_count": 6,
+  "floating_components_detected": 0,
+  "post_mate_verification_run": true,
+  "floating_component_details": [],
+  "underconstrained_component_hints": [],
+  "mate_attempt_summary": {
+    "attempted": 6,
+    "succeeded": 6,
+    "failed": 0
+  },
+  "mate_failure_summary": [],
+  "repair_attempted": true,
+  "repair_succeeded": true,
+  "pdf_export_attempted": true,
+  "pdf_export_succeeded": true,
+  "pdf_files": [
+    "crank_review.pdf",
+    "rod_review.pdf",
+    "slider_review.pdf",
+    "driver_gear_review.pdf",
+    "idler_gear_review.pdf",
+    "output_gear_review.pdf",
+    "assembly_review.pdf"
+  ],
+  "pdf_export_status": "full_pdf_package",
+  "pdf_export_warnings": [
+    {
+      "code": "PDF_SAVE_RETURN_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for crank_review.pdf, but the PDF file exists and was accepted.",
+      "source": "local_cad_runner",
+      "related_artifact": "crank_review.pdf"
+    },
+    {
+      "code": "PDF_SAVE_RETURN_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for rod_review.pdf, but the PDF file exists and was accepted.",
+      "source": "local_cad_runner",
+      "related_artifact": "rod_review.pdf"
+    },
+    {
+      "code": "PDF_SAVE_RETURN_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for slider_review.pdf, but the PDF file exists and was accepted.",
+      "source": "local_cad_runner",
+      "related_artifact": "slider_review.pdf"
+    },
+    {
+      "code": "PDF_SAVE_RETURN_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for driver_gear_review.pdf, but the PDF file exists and was accepted.",
+      "source": "local_cad_runner",
+      "related_artifact": "driver_gear_review.pdf"
+    },
+    {
+      "code": "PDF_SAVE_RETURN_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for idler_gear_review.pdf, but the PDF file exists and was accepted.",
+      "source": "local_cad_runner",
+      "related_artifact": "idler_gear_review.pdf"
+    },
+    {
+      "code": "PDF_SAVE_RETURN_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for output_gear_review.pdf, but the PDF file exists and was accepted.",
+      "source": "local_cad_runner",
+      "related_artifact": "output_gear_review.pdf"
+    },
+    {
+      "code": "PDF_SAVE_RETURN_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for assembly_review.pdf, but the PDF file exists and was accepted.",
+      "source": "local_cad_runner",
+      "related_artifact": "assembly_review.pdf"
+    }
+  ],
+  "pdf_limitations": [],
+  "pdf_runtime_notes": [
+    "SolidWorks SaveAs3 reported a non-success return value for crank review PDF, but the generated PDF file exists.",
+    "SolidWorks SaveAs3 reported a non-success return value for clamp review PDF, but the generated PDF file exists.",
+    "SolidWorks SaveAs3 reported a non-success return value for slider review PDF, but the generated PDF file exists.",
+    "SolidWorks SaveAs3 reported a non-success return value for driver_gear review PDF, but the generated PDF file exists.",
+    "SolidWorks SaveAs3 reported a non-success return value for idler_gear review PDF, but the generated PDF file exists.",
+    "SolidWorks SaveAs3 reported a non-success return value for output_gear review PDF, but the generated PDF file exists.",
+    "SolidWorks SaveAs3 reported a non-success return value for combined mechanism assembly review PDF, but the generated PDF file exists."
+  ],
+  "post_mate_validation_status": "passed",
+  "release_readiness": "release_ready",
+  "release_blockers": [],
+  "assembly_status": "full_basic_mate",
+  "warnings": [
+    {
+      "code": "SAVE_RETURN_VALUE_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for crank_disk.SLDPRT, but the file exists and was accepted.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Detailed connecting rod path failed and runner fell back to the stable clamp-like geometry path: SolidWorks failed to extrude the detailed connecting rod profile.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Native slider-crank connecting rod currently reuses the stable clamp-like part path; big-end and small-end detail are deferred to a later geometry hardening pass.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "REFERENCE_AXIS_WARNING",
+      "severity": "warning",
+      "message": "Reference axis ClampMateAxis creation failed: No supported reference-axis creation API was available on the current SolidWorks COM object.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SAVE_RETURN_VALUE_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for connecting_rod.SLDPRT, but the file exists and was accepted.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SAVE_RETURN_VALUE_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for slider_block.SLDPRT, but the file exists and was accepted.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Gear-train native first pass uses cylindrical gear placeholders; involute tooth geometry is deferred.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "driver_gear preserves pitch diameter and bore metadata, but tooth mesh validation is not implemented yet.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "REFERENCE_AXIS_WARNING",
+      "severity": "warning",
+      "message": "Reference axis ShaftMateAxis creation failed: No supported reference-axis creation API was available on the current SolidWorks COM object.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SAVE_RETURN_VALUE_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for driver_gear.SLDPRT, but the file exists and was accepted.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Gear-train native first pass uses cylindrical gear placeholders; involute tooth geometry is deferred.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "idler_gear preserves pitch diameter and bore metadata, but tooth mesh validation is not implemented yet.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "REFERENCE_AXIS_WARNING",
+      "severity": "warning",
+      "message": "Reference axis ShaftMateAxis creation failed: No supported reference-axis creation API was available on the current SolidWorks COM object.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SAVE_RETURN_VALUE_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for idler_gear.SLDPRT, but the file exists and was accepted.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Gear-train native first pass uses cylindrical gear placeholders; involute tooth geometry is deferred.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "output_gear preserves pitch diameter and bore metadata, but tooth mesh validation is not implemented yet.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "REFERENCE_AXIS_WARNING",
+      "severity": "warning",
+      "message": "Reference axis ShaftMateAxis creation failed: No supported reference-axis creation API was available on the current SolidWorks COM object.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SAVE_RETURN_VALUE_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for output_gear.SLDPRT, but the file exists and was accepted.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Crank-rod alignment mate selection failed for first component on Top Plane: Top Plane@crank_disk<1>@slider_crank_gear_train_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Crank-rod alignment mate selection failed for second component on Top Plane: Top Plane@connecting_rod<1>@slider_crank_gear_train_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Crank-rod alignment mate could not be attempted because the requested assembly planes were not selectable.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Crank-rod alignment mate selection failed for first component on Front Plane: Front Plane@crank_disk<1>@slider_crank_gear_train_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Crank-rod alignment mate selection failed for second component on Front Plane: Front Plane@connecting_rod<1>@slider_crank_gear_train_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Rod-slider alignment mate selection failed for first component on Top Plane: Top Plane@connecting_rod<1>@slider_crank_gear_train_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Rod-slider alignment mate selection failed for second component on Top Plane: Top Plane@slider_block<1>@slider_crank_gear_train_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Rod-slider alignment mate could not be attempted because the requested assembly planes were not selectable.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Rod-slider alignment mate selection failed for first component on Front Plane: Front Plane@connecting_rod<1>@slider_crank_gear_train_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Rod-slider alignment mate selection failed for second component on Front Plane: Front Plane@slider_block<1>@slider_crank_gear_train_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Driver-idler alignment mate selection failed for first component on Top Plane: Top Plane@driver_gear<1>@slider_crank_gear_train_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Driver-idler alignment mate selection failed for second component on Top Plane: Top Plane@idler_gear<1>@slider_crank_gear_train_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Driver-idler alignment mate could not be attempted because the requested assembly planes were not selectable.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Driver-idler alignment mate selection failed for first component on Front Plane: Front Plane@driver_gear<1>@slider_crank_gear_train_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Driver-idler alignment mate selection failed for second component on Front Plane: Front Plane@idler_gear<1>@slider_crank_gear_train_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Idler-output alignment mate selection failed for first component on Top Plane: Top Plane@idler_gear<1>@slider_crank_gear_train_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Idler-output alignment mate selection failed for second component on Top Plane: Top Plane@output_gear<1>@slider_crank_gear_train_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Idler-output alignment mate could not be attempted because the requested assembly planes were not selectable.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Idler-output alignment mate selection failed for first component on Front Plane: Front Plane@idler_gear<1>@slider_crank_gear_train_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Idler-output alignment mate selection failed for second component on Front Plane: Front Plane@output_gear<1>@slider_crank_gear_train_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Crank-driver cross-anchor mate selection failed for first component on Front Plane: Front Plane@crank_disk<1>@slider_crank_gear_train_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Crank-driver cross-anchor mate selection failed for second component on Front Plane: Front Plane@driver_gear<1>@slider_crank_gear_train_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Crank-driver cross-anchor mate could not be attempted because the requested assembly planes were not selectable.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Crank-driver cross-anchor mate selection failed for first component on Right Plane: Right Plane@crank_disk<1>@slider_crank_gear_train_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Crank-driver cross-anchor mate selection failed for second component on Right Plane: Right Plane@driver_gear<1>@slider_crank_gear_train_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Slider-output cross-anchor mate selection failed for first component on Front Plane: Front Plane@slider_block<1>@slider_crank_gear_train_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Slider-output cross-anchor mate selection failed for second component on Front Plane: Front Plane@output_gear<1>@slider_crank_gear_train_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Slider-output cross-anchor mate could not be attempted because the requested assembly planes were not selectable.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Slider-output cross-anchor mate selection failed for first component on Right Plane: Right Plane@slider_block<1>@slider_crank_gear_train_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Slider-output cross-anchor mate selection failed for second component on Right Plane: Right Plane@output_gear<1>@slider_crank_gear_train_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Initial combined in-memory mate pass did not produce a usable selection context; runner will attempt a save-and-reopen repair.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SAVE_RETURN_VALUE_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for slider_crank_gear_train_assembly.SLDASM, but the file exists and was accepted.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Combined save-and-reopen repair produced assembly status full_basic_mate with mate_count=6.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "ASSEMBLY_PARTIAL_ALIGNMENT",
+      "severity": "warning",
+      "message": "Combined save-and-reopen repair improved basic alignment coverage from 0 to 6 mates.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Combined native assembly achieved full basic mate coverage across the slider-crank and gear-train subgroups, but torque-transfer coupling and motion-defining kinematic mates are not implemented yet.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SAVE_RETURN_VALUE_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for slider_crank_gear_train_assembly.SLDASM, but the file exists and was accepted.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SAVE_RETURN_VALUE_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for assembly.step, but the file exists and was accepted.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "COMBINED_MECHANISM_LAYOUT_ONLY",
+      "severity": "warning",
+      "message": "Combined native runtime currently lays out the slider-crank loop and three-gear train in one review assembly, but torque-transfer coupling between the two submechanisms is not implemented yet.",
+      "source": "local_cad_runner",
+      "related_artifact": "slider_crank_gear_train_assembly.SLDASM"
+    },
+    {
+      "code": "GEAR_PLACEHOLDER_NATIVE",
+      "severity": "info",
+      "message": "Combined native runtime currently uses cylindrical gear placeholders; involute tooth detail is deferred.",
+      "source": "local_cad_runner",
+      "related_artifact": "slider_crank_gear_train_assembly.SLDASM"
+    },
+    {
+      "code": "COMBINED_KINEMATIC_VALIDATION_NOT_IMPLEMENTED",
+      "severity": "warning",
+      "message": "Combined assembly achieved full basic spatial anchoring for review, but crank-pin joints, slider-guide joints, and rotational gear meshing mates are not implemented yet.",
+      "source": "local_cad_runner",
+      "related_artifact": "slider_crank_gear_train_assembly.SLDASM"
+    },
+    {
+      "code": "PDF_SAVE_RETURN_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for crank_review.pdf, but the PDF file exists and was accepted.",
+      "source": "local_cad_runner",
+      "related_artifact": "crank_review.pdf"
+    },
+    {
+      "code": "PDF_SAVE_RETURN_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for rod_review.pdf, but the PDF file exists and was accepted.",
+      "source": "local_cad_runner",
+      "related_artifact": "rod_review.pdf"
+    },
+    {
+      "code": "PDF_SAVE_RETURN_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for slider_review.pdf, but the PDF file exists and was accepted.",
+      "source": "local_cad_runner",
+      "related_artifact": "slider_review.pdf"
+    },
+    {
+      "code": "PDF_SAVE_RETURN_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for driver_gear_review.pdf, but the PDF file exists and was accepted.",
+      "source": "local_cad_runner",
+      "related_artifact": "driver_gear_review.pdf"
+    },
+    {
+      "code": "PDF_SAVE_RETURN_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for idler_gear_review.pdf, but the PDF file exists and was accepted.",
+      "source": "local_cad_runner",
+      "related_artifact": "idler_gear_review.pdf"
+    },
+    {
+      "code": "PDF_SAVE_RETURN_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for output_gear_review.pdf, but the PDF file exists and was accepted.",
+      "source": "local_cad_runner",
+      "related_artifact": "output_gear_review.pdf"
+    },
+    {
+      "code": "PDF_SAVE_RETURN_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for assembly_review.pdf, but the PDF file exists and was accepted.",
+      "source": "local_cad_runner",
+      "related_artifact": "assembly_review.pdf"
+    }
+  ],
+  "warning_severity_summary": {
+    "info_count": 1,
+    "warning_count": 64,
+    "blocking_warning_count": 0,
+    "has_blocking_warning": false
+  },
+  "failed_mate_details": [],
+  "floating_component_hints": [],
+  "exported_files": [
+    "assembly.step"
+  ],
+  "stdout_log": "runner_stdout.log",
+  "stderr_log": "runner_stderr.log",
+  "output_file": "crank_disk.SLDPRT",
+  "mechanism_type": "slider_crank_with_gear_train",
+  "save_results": {
+    "crank_disk": {
+      "save_return_value": false,
+      "output_size_bytes": 73358,
+      "pdf_export": {
+        "attempted": true,
+        "succeeded": true,
+        "file": "crank_review.pdf",
+        "warnings": [
+          {
+            "code": "PDF_SAVE_RETURN_WARNING",
+            "severity": "warning",
+            "message": "SolidWorks SaveAs3 returned a non-success value for crank_review.pdf, but the PDF file exists and was accepted.",
+            "source": "local_cad_runner",
+            "related_artifact": "crank_review.pdf"
+          }
+        ],
+        "limitations": [],
+        "runtime_note": "SolidWorks SaveAs3 reported a non-success return value for crank review PDF, but the generated PDF file exists."
+      }
+    },
+    "connecting_rod": {
+      "save_return_value": false,
+      "output_size_bytes": 61186,
+      "pdf_export": {
+        "attempted": true,
+        "succeeded": true,
+        "file": "rod_review.pdf",
+        "warnings": [
+          {
+            "code": "PDF_SAVE_RETURN_WARNING",
+            "severity": "warning",
+            "message": "SolidWorks SaveAs3 returned a non-success value for rod_review.pdf, but the PDF file exists and was accepted.",
+            "source": "local_cad_runner",
+            "related_artifact": "rod_review.pdf"
+          }
+        ],
+        "limitations": [],
+        "runtime_note": "SolidWorks SaveAs3 reported a non-success return value for clamp review PDF, but the generated PDF file exists."
+      },
+      "geometry_mode": "stable_fallback",
+      "fallback_reason": "SolidWorks failed to extrude the detailed connecting rod profile."
+    },
+    "slider_block": {
+      "save_return_value": false,
+      "output_size_bytes": 56272,
+      "pdf_export": {
+        "attempted": true,
+        "succeeded": true,
+        "file": "slider_review.pdf",
+        "warnings": [
+          {
+            "code": "PDF_SAVE_RETURN_WARNING",
+            "severity": "warning",
+            "message": "SolidWorks SaveAs3 returned a non-success value for slider_review.pdf, but the PDF file exists and was accepted.",
+            "source": "local_cad_runner",
+            "related_artifact": "slider_review.pdf"
+          }
+        ],
+        "limitations": [],
+        "runtime_note": "SolidWorks SaveAs3 reported a non-success return value for slider review PDF, but the generated PDF file exists."
+      }
+    },
+    "driver_gear": {
+      "save_return_value": false,
+      "output_size_bytes": 68044,
+      "pdf_export": {
+        "attempted": true,
+        "succeeded": true,
+        "file": "driver_gear_review.pdf",
+        "warnings": [
+          {
+            "code": "PDF_SAVE_RETURN_WARNING",
+            "severity": "warning",
+            "message": "SolidWorks SaveAs3 returned a non-success value for driver_gear_review.pdf, but the PDF file exists and was accepted.",
+            "source": "local_cad_runner",
+            "related_artifact": "driver_gear_review.pdf"
+          }
+        ],
+        "limitations": [],
+        "runtime_note": "SolidWorks SaveAs3 reported a non-success return value for driver_gear review PDF, but the generated PDF file exists."
+      },
+      "geometry_mode": "placeholder_disk_native",
+      "tooth_count": 30.0
+    },
+    "idler_gear": {
+      "save_return_value": false,
+      "output_size_bytes": 71462,
+      "pdf_export": {
+        "attempted": true,
+        "succeeded": true,
+        "file": "idler_gear_review.pdf",
+        "warnings": [
+          {
+            "code": "PDF_SAVE_RETURN_WARNING",
+            "severity": "warning",
+            "message": "SolidWorks SaveAs3 returned a non-success value for idler_gear_review.pdf, but the PDF file exists and was accepted.",
+            "source": "local_cad_runner",
+            "related_artifact": "idler_gear_review.pdf"
+          }
+        ],
+        "limitations": [],
+        "runtime_note": "SolidWorks SaveAs3 reported a non-success return value for idler_gear review PDF, but the generated PDF file exists."
+      },
+      "geometry_mode": "placeholder_disk_native",
+      "tooth_count": 20.0
+    },
+    "output_gear": {
+      "save_return_value": false,
+      "output_size_bytes": 66917,
+      "pdf_export": {
+        "attempted": true,
+        "succeeded": true,
+        "file": "output_gear_review.pdf",
+        "warnings": [
+          {
+            "code": "PDF_SAVE_RETURN_WARNING",
+            "severity": "warning",
+            "message": "SolidWorks SaveAs3 returned a non-success value for output_gear_review.pdf, but the PDF file exists and was accepted.",
+            "source": "local_cad_runner",
+            "related_artifact": "output_gear_review.pdf"
+          }
+        ],
+        "limitations": [],
+        "runtime_note": "SolidWorks SaveAs3 reported a non-success return value for output_gear review PDF, but the generated PDF file exists."
+      },
+      "geometry_mode": "placeholder_disk_native",
+      "tooth_count": 40.0
+    },
+    "assembly": {
+      "mate_attempted": true,
+      "mate_succeeded": true,
+      "mate_count": 6,
+      "failed_mate_details": [],
+      "repair_attempted": true,
+      "repair_succeeded": true,
+      "mate_execution_mode": "combined_cross_anchor_plane_alignment_with_save_reopen_repair",
+      "planned_mate_attempts": 6,
+      "fully_anchored_basic_alignment": true,
+      "assembly_file": {
+        "save_return_value": false,
+        "output_size_bytes": 92905
+      },
+      "step_file": {
+        "save_return_value": false,
+        "output_size_bytes": 135657
+      },
+      "pdf_export": {
+        "attempted": true,
+        "succeeded": true,
+        "file": "assembly_review.pdf",
+        "warnings": [
+          {
+            "code": "PDF_SAVE_RETURN_WARNING",
+            "severity": "warning",
+            "message": "SolidWorks SaveAs3 returned a non-success value for assembly_review.pdf, but the PDF file exists and was accepted.",
+            "source": "local_cad_runner",
+            "related_artifact": "assembly_review.pdf"
+          }
+        ],
+        "limitations": [],
+        "runtime_note": "SolidWorks SaveAs3 reported a non-success return value for combined mechanism assembly review PDF, but the generated PDF file exists."
+      }
+    }
+  },
+  "geometry_modes": {
+    "connecting_rod": "stable_fallback",
+    "driver_gear": "placeholder_disk_native",
+    "idler_gear": "placeholder_disk_native",
+    "output_gear": "placeholder_disk_native"
+  },
+  "assembly_repair_summary": {
+    "mate_execution_mode": "combined_cross_anchor_plane_alignment_with_save_reopen_repair",
+    "repair_attempted": true,
+    "repair_succeeded": true,
+    "planned_mate_attempts": 6,
+    "fully_anchored_basic_alignment": true
+  },
+  "generated_file_roles": {
+    "primary_part": "crank_disk.SLDPRT",
+    "secondary_part": "connecting_rod.SLDPRT",
+    "additional_part_files": [
+      "slider_block.SLDPRT",
+      "driver_gear.SLDPRT",
+      "idler_gear.SLDPRT",
+      "output_gear.SLDPRT"
+    ],
+    "assembly": "slider_crank_gear_train_assembly.SLDASM"
+  }
+}

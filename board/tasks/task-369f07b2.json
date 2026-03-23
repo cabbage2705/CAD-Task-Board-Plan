@@ -1,0 +1,15 @@
+{
+  "task_id": "task-369f07b2",
+  "title": "Torsion machine basic set",
+  "user_goal": "T\u1ea1o shaft, clamp jaw, assembly, STEP, BOM v\u00e0 review package",
+  "status": "inbox",
+  "owner_agent": "manager",
+  "current_step": "manager_triage",
+  "required_inputs": [],
+  "missing_inputs": [],
+  "artifacts": [],
+  "handoff_history": [],
+  "approval_required": false,
+  "last_error": "",
+  "retry_count": 0
+}

@@ -1,0 +1,4 @@
+part_name,file_name,quantity,type
+main_torsion_shaft,main_torsion_shaft.sldprt,1,part
+clamp_jaw,clamp_jaw.sldprt,1,part
+torsion_machine_assembly,torsion_machine_assembly.sldasm,1,assembly

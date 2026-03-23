@@ -1,0 +1,499 @@
+{
+  "runner_name": "local_cad_runner",
+  "backend_type": "solidworks_pywin32",
+  "created_at": "2026-03-22T17:59:25.216574+00:00",
+  "status": "SUCCESS",
+  "generated_files": [
+    "driver_gear.sldprt",
+    "idler_gear.sldprt",
+    "output_gear.sldprt",
+    "gear_train_assembly.sldasm"
+  ],
+  "shaft_file": "driver_gear.sldprt",
+  "clamp_file": "idler_gear.sldprt",
+  "assembly_file": "gear_train_assembly.sldasm",
+  "parameters_used": {
+    "mechanism": {
+      "mechanism_type": "gear_train"
+    },
+    "driver_gear": {
+      "part_name": "driver_gear",
+      "pitch_diameter_mm": 90.0,
+      "thickness_mm": 12.0,
+      "bore_diameter_mm": 12.0,
+      "tooth_count": 30.0
+    },
+    "idler_gear": {
+      "part_name": "idler_gear",
+      "pitch_diameter_mm": 60.0,
+      "thickness_mm": 12.0,
+      "bore_diameter_mm": 10.0,
+      "tooth_count": 20.0
+    },
+    "output_gear": {
+      "part_name": "output_gear",
+      "pitch_diameter_mm": 120.0,
+      "thickness_mm": 14.0,
+      "bore_diameter_mm": 14.0,
+      "tooth_count": 40.0
+    },
+    "assembly": {
+      "assembly_name": "gear_train_assembly",
+      "mate_strategy": "basic_alignment",
+      "driver_to_idler_center_distance_mm": 75.0,
+      "idler_to_output_center_distance_mm": 90.0
+    }
+  },
+  "mate_attempted": true,
+  "mate_succeeded": true,
+  "mate_count": 2,
+  "floating_components_detected": 1,
+  "post_mate_verification_run": true,
+  "floating_component_details": [
+    {
+      "component_name": "output_gear",
+      "reason": "Only a subset of planned mates succeeded.",
+      "evidence": "Assembly gear_train_assembly reached partial_alignment_only and review package remains constrained only by basic alignment.",
+      "suggested_fix": "Inspect plane/concentric references and rerun a controlled mate repair attempt."
+    }
+  ],
+  "underconstrained_component_hints": [
+    "output_gear may remain partially floating because only a subset of mates succeeded.",
+    {
+      "component_name": "gear_train_assembly",
+      "hint": "Assembly may still allow limited motion during review because only basic alignment was achieved."
+    }
+  ],
+  "mate_attempt_summary": {
+    "attempted": 2,
+    "succeeded": 2,
+    "failed": 0
+  },
+  "mate_failure_summary": [],
+  "repair_attempted": true,
+  "repair_succeeded": false,
+  "pdf_export_attempted": true,
+  "pdf_export_succeeded": true,
+  "pdf_files": [
+    "driver_gear_review.pdf",
+    "idler_gear_review.pdf",
+    "output_gear_review.pdf",
+    "assembly_review.pdf"
+  ],
+  "pdf_export_status": "full_pdf_package",
+  "pdf_export_warnings": [
+    {
+      "code": "PDF_SAVE_RETURN_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for driver_gear_review.pdf, but the PDF file exists and was accepted.",
+      "source": "local_cad_runner",
+      "related_artifact": "driver_gear_review.pdf"
+    },
+    {
+      "code": "PDF_SAVE_RETURN_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for idler_gear_review.pdf, but the PDF file exists and was accepted.",
+      "source": "local_cad_runner",
+      "related_artifact": "idler_gear_review.pdf"
+    },
+    {
+      "code": "PDF_SAVE_RETURN_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for output_gear_review.pdf, but the PDF file exists and was accepted.",
+      "source": "local_cad_runner",
+      "related_artifact": "output_gear_review.pdf"
+    },
+    {
+      "code": "PDF_SAVE_RETURN_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for assembly_review.pdf, but the PDF file exists and was accepted.",
+      "source": "local_cad_runner",
+      "related_artifact": "assembly_review.pdf"
+    }
+  ],
+  "pdf_limitations": [],
+  "pdf_runtime_notes": [
+    "SolidWorks SaveAs3 reported a non-success return value for driver_gear review PDF, but the generated PDF file exists.",
+    "SolidWorks SaveAs3 reported a non-success return value for idler_gear review PDF, but the generated PDF file exists.",
+    "SolidWorks SaveAs3 reported a non-success return value for output_gear review PDF, but the generated PDF file exists.",
+    "SolidWorks SaveAs3 reported a non-success return value for gear-train assembly review PDF, but the generated PDF file exists."
+  ],
+  "post_mate_validation_status": "warning",
+  "release_readiness": "review_only",
+  "release_blockers": [
+    "ASSEMBLY_ALIGNMENT_INCOMPLETE",
+    "POST_MATE_VALIDATION_WARNING",
+    "FLOATING_COMPONENTS_PRESENT",
+    "MATE_REPAIR_FAILED"
+  ],
+  "assembly_status": "partial_alignment_only",
+  "warnings": [
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Gear-train native first pass uses cylindrical gear placeholders; involute tooth geometry is deferred.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "driver_gear preserves pitch diameter and bore metadata, but tooth mesh validation is not implemented yet.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "REFERENCE_AXIS_WARNING",
+      "severity": "warning",
+      "message": "Reference axis ShaftMateAxis creation failed: No supported reference-axis creation API was available on the current SolidWorks COM object.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SAVE_RETURN_VALUE_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for driver_gear.sldprt, but the file exists and was accepted.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Gear-train native first pass uses cylindrical gear placeholders; involute tooth geometry is deferred.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "idler_gear preserves pitch diameter and bore metadata, but tooth mesh validation is not implemented yet.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "REFERENCE_AXIS_WARNING",
+      "severity": "warning",
+      "message": "Reference axis ShaftMateAxis creation failed: No supported reference-axis creation API was available on the current SolidWorks COM object.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SAVE_RETURN_VALUE_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for idler_gear.sldprt, but the file exists and was accepted.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Gear-train native first pass uses cylindrical gear placeholders; involute tooth geometry is deferred.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "output_gear preserves pitch diameter and bore metadata, but tooth mesh validation is not implemented yet.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "REFERENCE_AXIS_WARNING",
+      "severity": "warning",
+      "message": "Reference axis ShaftMateAxis creation failed: No supported reference-axis creation API was available on the current SolidWorks COM object.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SAVE_RETURN_VALUE_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for output_gear.sldprt, but the file exists and was accepted.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Driver-idler alignment mate selection failed for first component on Top Plane: Top Plane@driver_gear<1>@gear_train_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Driver-idler alignment mate selection failed for second component on Top Plane: Top Plane@idler_gear<1>@gear_train_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Driver-idler alignment mate could not be attempted because the requested assembly planes were not selectable.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Driver-idler alignment mate selection failed for first component on Front Plane: Front Plane@driver_gear<1>@gear_train_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Driver-idler alignment mate selection failed for second component on Front Plane: Front Plane@idler_gear<1>@gear_train_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Idler-output alignment mate selection failed for first component on Top Plane: Top Plane@idler_gear<1>@gear_train_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Idler-output alignment mate selection failed for second component on Top Plane: Top Plane@output_gear<1>@gear_train_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Idler-output alignment mate could not be attempted because the requested assembly planes were not selectable.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Idler-output alignment mate selection failed for first component on Front Plane: Front Plane@idler_gear<1>@gear_train_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Idler-output alignment mate selection failed for second component on Front Plane: Front Plane@output_gear<1>@gear_train_assembly: returned False",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Initial gear-train in-memory mate pass did not produce a usable selection context; runner will attempt a save-and-reopen repair.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SAVE_RETURN_VALUE_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for gear_train_assembly.sldasm, but the file exists and was accepted.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Gear-train save-and-reopen repair produced assembly status partial_alignment_only with mate_count=2.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Native gear-train generator currently uses cylindrical gear placeholders; involute teeth and tooth-mesh validation are deferred.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "CAD_RUNTIME_WARNING",
+      "severity": "warning",
+      "message": "Native gear-train assembly currently uses conservative top-plane/front-plane alignment only; rotational gear meshing mates are not implemented yet.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SAVE_RETURN_VALUE_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for gear_train_assembly.sldasm, but the file exists and was accepted.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "SAVE_RETURN_VALUE_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for assembly.step, but the file exists and was accepted.",
+      "source": "local_cad_runner"
+    },
+    {
+      "code": "GEAR_PLACEHOLDER_NATIVE",
+      "severity": "info",
+      "message": "Gear-train native runtime currently uses cylindrical gear placeholders; involute tooth detail is deferred.",
+      "source": "local_cad_runner",
+      "related_artifact": "gear_train_assembly.sldasm"
+    },
+    {
+      "code": "GEAR_MESH_VALIDATION_NOT_IMPLEMENTED",
+      "severity": "warning",
+      "message": "Gear-train assembly uses center-distance placement and plane alignment only; tooth mesh validation is not implemented yet.",
+      "source": "local_cad_runner",
+      "related_artifact": "gear_train_assembly.sldasm"
+    },
+    {
+      "code": "ASSEMBLY_PARTIAL_ALIGNMENT",
+      "severity": "warning",
+      "message": "Gear-train assembly created but only partial alignment was achieved.",
+      "source": "local_cad_runner",
+      "related_artifact": "gear_train_assembly.sldasm"
+    },
+    {
+      "code": "FLOATING_COMPONENTS_PRESENT",
+      "severity": "warning",
+      "message": "Gear-train diagnostics suggest one or more components may still be floating or under-constrained.",
+      "source": "local_cad_runner",
+      "related_artifact": "gear_train_assembly.sldasm"
+    },
+    {
+      "code": "PDF_SAVE_RETURN_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for driver_gear_review.pdf, but the PDF file exists and was accepted.",
+      "source": "local_cad_runner",
+      "related_artifact": "driver_gear_review.pdf"
+    },
+    {
+      "code": "PDF_SAVE_RETURN_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for idler_gear_review.pdf, but the PDF file exists and was accepted.",
+      "source": "local_cad_runner",
+      "related_artifact": "idler_gear_review.pdf"
+    },
+    {
+      "code": "PDF_SAVE_RETURN_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for output_gear_review.pdf, but the PDF file exists and was accepted.",
+      "source": "local_cad_runner",
+      "related_artifact": "output_gear_review.pdf"
+    },
+    {
+      "code": "PDF_SAVE_RETURN_WARNING",
+      "severity": "warning",
+      "message": "SolidWorks SaveAs3 returned a non-success value for assembly_review.pdf, but the PDF file exists and was accepted.",
+      "source": "local_cad_runner",
+      "related_artifact": "assembly_review.pdf"
+    }
+  ],
+  "warning_severity_summary": {
+    "info_count": 1,
+    "warning_count": 36,
+    "blocking_warning_count": 0,
+    "has_blocking_warning": false
+  },
+  "failed_mate_details": [],
+  "floating_component_hints": [
+    "output_gear may remain partially floating because only a subset of mates succeeded.",
+    "gear_train_assembly may still allow limited component motion during review."
+  ],
+  "exported_files": [
+    "assembly.step"
+  ],
+  "stdout_log": "runner_stdout.log",
+  "stderr_log": "runner_stderr.log",
+  "output_file": "driver_gear.sldprt",
+  "mechanism_type": "gear_train",
+  "save_results": {
+    "driver_gear": {
+      "save_return_value": false,
+      "output_size_bytes": 68314,
+      "pdf_export": {
+        "attempted": true,
+        "succeeded": true,
+        "file": "driver_gear_review.pdf",
+        "warnings": [
+          {
+            "code": "PDF_SAVE_RETURN_WARNING",
+            "severity": "warning",
+            "message": "SolidWorks SaveAs3 returned a non-success value for driver_gear_review.pdf, but the PDF file exists and was accepted.",
+            "source": "local_cad_runner",
+            "related_artifact": "driver_gear_review.pdf"
+          }
+        ],
+        "limitations": [],
+        "runtime_note": "SolidWorks SaveAs3 reported a non-success return value for driver_gear review PDF, but the generated PDF file exists."
+      },
+      "geometry_mode": "placeholder_disk_native",
+      "tooth_count": 30.0
+    },
+    "idler_gear": {
+      "save_return_value": false,
+      "output_size_bytes": 70448,
+      "pdf_export": {
+        "attempted": true,
+        "succeeded": true,
+        "file": "idler_gear_review.pdf",
+        "warnings": [
+          {
+            "code": "PDF_SAVE_RETURN_WARNING",
+            "severity": "warning",
+            "message": "SolidWorks SaveAs3 returned a non-success value for idler_gear_review.pdf, but the PDF file exists and was accepted.",
+            "source": "local_cad_runner",
+            "related_artifact": "idler_gear_review.pdf"
+          }
+        ],
+        "limitations": [],
+        "runtime_note": "SolidWorks SaveAs3 reported a non-success return value for idler_gear review PDF, but the generated PDF file exists."
+      },
+      "geometry_mode": "placeholder_disk_native",
+      "tooth_count": 20.0
+    },
+    "output_gear": {
+      "save_return_value": false,
+      "output_size_bytes": 67856,
+      "pdf_export": {
+        "attempted": true,
+        "succeeded": true,
+        "file": "output_gear_review.pdf",
+        "warnings": [
+          {
+            "code": "PDF_SAVE_RETURN_WARNING",
+            "severity": "warning",
+            "message": "SolidWorks SaveAs3 returned a non-success value for output_gear_review.pdf, but the PDF file exists and was accepted.",
+            "source": "local_cad_runner",
+            "related_artifact": "output_gear_review.pdf"
+          }
+        ],
+        "limitations": [],
+        "runtime_note": "SolidWorks SaveAs3 reported a non-success return value for output_gear review PDF, but the generated PDF file exists."
+      },
+      "geometry_mode": "placeholder_disk_native",
+      "tooth_count": 40.0
+    },
+    "assembly": {
+      "mate_attempted": true,
+      "mate_succeeded": true,
+      "mate_count": 2,
+      "failed_mate_details": [],
+      "repair_attempted": true,
+      "repair_succeeded": false,
+      "mate_execution_mode": "gear_train_plane_alignment_with_save_reopen_repair",
+      "assembly_file": {
+        "save_return_value": false,
+        "output_size_bytes": 82664
+      },
+      "step_file": {
+        "save_return_value": false,
+        "output_size_bytes": 62720
+      },
+      "pdf_export": {
+        "attempted": true,
+        "succeeded": true,
+        "file": "assembly_review.pdf",
+        "warnings": [
+          {
+            "code": "PDF_SAVE_RETURN_WARNING",
+            "severity": "warning",
+            "message": "SolidWorks SaveAs3 returned a non-success value for assembly_review.pdf, but the PDF file exists and was accepted.",
+            "source": "local_cad_runner",
+            "related_artifact": "assembly_review.pdf"
+          }
+        ],
+        "limitations": [],
+        "runtime_note": "SolidWorks SaveAs3 reported a non-success return value for gear-train assembly review PDF, but the generated PDF file exists."
+      }
+    }
+  },
+  "geometry_modes": {
+    "driver_gear": "placeholder_disk_native",
+    "idler_gear": "placeholder_disk_native",
+    "output_gear": "placeholder_disk_native"
+  },
+  "assembly_repair_summary": {
+    "mate_execution_mode": "gear_train_plane_alignment_with_save_reopen_repair",
+    "repair_attempted": true,
+    "repair_succeeded": false
+  },
+  "generated_file_roles": {
+    "primary_part": "driver_gear.sldprt",
+    "secondary_part": "idler_gear.sldprt",
+    "additional_part_files": [
+      "output_gear.sldprt"
+    ],
+    "assembly": "gear_train_assembly.sldasm"
+  }
+}

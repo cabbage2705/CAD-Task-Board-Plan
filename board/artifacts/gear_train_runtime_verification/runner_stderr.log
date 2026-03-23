@@ -1,0 +1,37 @@
+Gear-train native first pass uses cylindrical gear placeholders; involute tooth geometry is deferred.
+driver_gear preserves pitch diameter and bore metadata, but tooth mesh validation is not implemented yet.
+Reference axis ShaftMateAxis creation failed: No supported reference-axis creation API was available on the current SolidWorks COM object.
+SolidWorks SaveAs3 returned a non-success value for driver_gear.SLDPRT, but the file exists and was accepted.
+Gear-train native first pass uses cylindrical gear placeholders; involute tooth geometry is deferred.
+idler_gear preserves pitch diameter and bore metadata, but tooth mesh validation is not implemented yet.
+Reference axis ShaftMateAxis creation failed: No supported reference-axis creation API was available on the current SolidWorks COM object.
+SolidWorks SaveAs3 returned a non-success value for idler_gear.SLDPRT, but the file exists and was accepted.
+Gear-train native first pass uses cylindrical gear placeholders; involute tooth geometry is deferred.
+output_gear preserves pitch diameter and bore metadata, but tooth mesh validation is not implemented yet.
+Reference axis ShaftMateAxis creation failed: No supported reference-axis creation API was available on the current SolidWorks COM object.
+SolidWorks SaveAs3 returned a non-success value for output_gear.SLDPRT, but the file exists and was accepted.
+Driver-idler alignment mate selection failed for first component on Top Plane: Top Plane@driver_gear<1>@gear_train_assembly: returned False
+Driver-idler alignment mate selection failed for second component on Top Plane: Top Plane@idler_gear<1>@gear_train_assembly: returned False
+Driver-idler alignment mate could not be attempted because the requested assembly planes were not selectable.
+Driver-idler alignment mate selection failed for first component on Front Plane: Front Plane@driver_gear<1>@gear_train_assembly: returned False
+Driver-idler alignment mate selection failed for second component on Front Plane: Front Plane@idler_gear<1>@gear_train_assembly: returned False
+Idler-output alignment mate selection failed for first component on Top Plane: Top Plane@idler_gear<1>@gear_train_assembly: returned False
+Idler-output alignment mate selection failed for second component on Top Plane: Top Plane@output_gear<1>@gear_train_assembly: returned False
+Idler-output alignment mate could not be attempted because the requested assembly planes were not selectable.
+Idler-output alignment mate selection failed for first component on Front Plane: Front Plane@idler_gear<1>@gear_train_assembly: returned False
+Idler-output alignment mate selection failed for second component on Front Plane: Front Plane@output_gear<1>@gear_train_assembly: returned False
+Initial gear-train in-memory mate pass did not produce a usable selection context; runner will attempt a save-and-reopen repair.
+SolidWorks SaveAs3 returned a non-success value for gear_train_assembly.SLDASM, but the file exists and was accepted.
+Gear-train save-and-reopen repair produced assembly status partial_alignment_only with mate_count=2.
+Native gear-train generator currently uses cylindrical gear placeholders; involute teeth and tooth-mesh validation are deferred.
+Native gear-train assembly currently uses conservative top-plane/front-plane alignment only; rotational gear meshing mates are not implemented yet.
+SolidWorks SaveAs3 returned a non-success value for gear_train_assembly.SLDASM, but the file exists and was accepted.
+SolidWorks SaveAs3 returned a non-success value for assembly.step, but the file exists and was accepted.
+Gear-train native runtime currently uses cylindrical gear placeholders; involute tooth detail is deferred.
+Gear-train assembly uses center-distance placement and plane alignment only; tooth mesh validation is not implemented yet.
+Gear-train assembly created but only partial alignment was achieved.
+Gear-train diagnostics suggest one or more components may still be floating or under-constrained.
+SolidWorks SaveAs3 returned a non-success value for driver_gear_review.pdf, but the PDF file exists and was accepted.
+SolidWorks SaveAs3 returned a non-success value for idler_gear_review.pdf, but the PDF file exists and was accepted.
+SolidWorks SaveAs3 returned a non-success value for output_gear_review.pdf, but the PDF file exists and was accepted.
+SolidWorks SaveAs3 returned a non-success value for assembly_review.pdf, but the PDF file exists and was accepted.

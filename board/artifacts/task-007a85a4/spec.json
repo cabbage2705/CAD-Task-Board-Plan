@@ -1,0 +1,18 @@
+{
+  "task_id": "task-007a85a4",
+  "title": "Clarify demo plate",
+  "user_goal": "Create a motor plate for a NEMA17 mount",
+  "inferred_design_type": "plate",
+  "required_inputs": [
+    "hole spacing",
+    "plate thickness"
+  ],
+  "missing_inputs": [
+    "hole spacing"
+  ],
+  "assumptions": [
+    "Planner generated a minimal local-first spec for milestone 0.2.",
+    "Using required_inputs supplied on the task.",
+    "Inferred design type: plate."
+  ]
+}

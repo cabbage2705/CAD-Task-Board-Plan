@@ -1,0 +1,67 @@
+{
+  "runner_name": "local_cad_runner",
+  "backend_type": "solidworks_pywin32",
+  "created_at": "2026-03-21T13:01:29.793937+00:00",
+  "status": "SUCCESS",
+  "generated_files": [
+    "main_torsion_shaft.sldprt",
+    "clamp_jaw.sldprt",
+    "torsion_machine_assembly.sldasm"
+  ],
+  "shaft_file": "main_torsion_shaft.sldprt",
+  "clamp_file": "clamp_jaw.sldprt",
+  "assembly_file": "torsion_machine_assembly.sldasm",
+  "parameters_used": {
+    "shaft": {
+      "part_name": "main_torsion_shaft",
+      "shaft_length_mm": 180.0,
+      "shaft_diameter_mm": 20.0
+    },
+    "clamp_jaw": {
+      "part_name": "clamp_jaw",
+      "jaw_length_mm": 50.0,
+      "jaw_width_mm": 40.0,
+      "jaw_thickness_mm": 20.0,
+      "jaw_hole_diameter_mm": 20.5
+    },
+    "assembly": {
+      "assembly_name": "torsion_machine_assembly",
+      "mate_strategy": "basic_alignment"
+    }
+  },
+  "assembly_status": "partial_alignment_only",
+  "warnings": [
+    "SolidWorks SaveAs3 returned a non-success value for main_torsion_shaft.sldprt, but the file exists and was accepted.",
+    "SolidWorks SaveAs3 returned a non-success value for clamp_jaw.sldprt, but the file exists and was accepted.",
+    "Assembly was created with inserted components and basic alignment only; advanced mates were not applied in milestone 0.6.",
+    "SolidWorks SaveAs3 returned a non-success value for torsion_machine_assembly.sldasm, but the file exists and was accepted.",
+    "SolidWorks SaveAs3 returned a non-success value for assembly.step, but the file exists and was accepted.",
+    "PDF export is not implemented in milestone 0.7; review package currently includes native CAD and STEP only."
+  ],
+  "exported_files": [
+    "assembly.step"
+  ],
+  "stdout_log": "runner_stdout.log",
+  "stderr_log": "runner_stderr.log",
+  "output_file": "main_torsion_shaft.sldprt",
+  "save_results": {
+    "shaft": {
+      "save_return_value": false,
+      "output_size_bytes": 66208
+    },
+    "clamp_jaw": {
+      "save_return_value": false,
+      "output_size_bytes": 61111
+    },
+    "assembly": {
+      "assembly_file": {
+        "save_return_value": false,
+        "output_size_bytes": 67750
+      },
+      "step_file": {
+        "save_return_value": false,
+        "output_size_bytes": 42628
+      }
+    }
+  }
+}

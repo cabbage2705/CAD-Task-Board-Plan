@@ -1,0 +1,102 @@
+{
+  "schema_version": "cad_runner_input_v2",
+  "mechanism_type": "gear_train",
+  "command_arguments": {
+    "mechanism_type": "gear_train",
+    "output": "C:\\Users\\Windows 11 Home\\Desktop\\New folder\\board\\artifacts\\gear_train_runtime_verification_inputjson\\driver_gear.sldprt",
+    "assembly_output": "C:\\Users\\Windows 11 Home\\Desktop\\New folder\\board\\artifacts\\gear_train_runtime_verification_inputjson\\gear_train_assembly.sldasm",
+    "step_output": "C:\\Users\\Windows 11 Home\\Desktop\\New folder\\board\\artifacts\\gear_train_runtime_verification_inputjson\\assembly.step",
+    "idler_output": "C:\\Users\\Windows 11 Home\\Desktop\\New folder\\board\\artifacts\\gear_train_runtime_verification_inputjson\\idler_gear.sldprt",
+    "driven_output": "C:\\Users\\Windows 11 Home\\Desktop\\New folder\\board\\artifacts\\gear_train_runtime_verification_inputjson\\output_gear.sldprt",
+    "driver_pitch_diameter_mm": 90.0,
+    "driver_thickness_mm": 12.0,
+    "driver_bore_diameter_mm": 12.0,
+    "driver_tooth_count": 30.0,
+    "idler_pitch_diameter_mm": 60.0,
+    "idler_thickness_mm": 12.0,
+    "idler_bore_diameter_mm": 10.0,
+    "idler_tooth_count": 20.0,
+    "driven_pitch_diameter_mm": 120.0,
+    "driven_thickness_mm": 14.0,
+    "driven_bore_diameter_mm": 14.0,
+    "driven_tooth_count": 40.0,
+    "driver_idler_center_distance_mm": 75.0,
+    "idler_driven_center_distance_mm": 90.0,
+    "mate_strategy": "basic_alignment"
+  },
+  "cad_parameters": {
+    "mechanism": {
+      "mechanism_type": "gear_train"
+    },
+    "driver_gear": {
+      "part_name": "driver_gear",
+      "pitch_diameter_mm": 90.0,
+      "thickness_mm": 12.0,
+      "bore_diameter_mm": 12.0,
+      "tooth_count": 30.0
+    },
+    "idler_gear": {
+      "part_name": "idler_gear",
+      "pitch_diameter_mm": 60.0,
+      "thickness_mm": 12.0,
+      "bore_diameter_mm": 10.0,
+      "tooth_count": 20.0
+    },
+    "output_gear": {
+      "part_name": "output_gear",
+      "pitch_diameter_mm": 120.0,
+      "thickness_mm": 14.0,
+      "bore_diameter_mm": 14.0,
+      "tooth_count": 40.0
+    },
+    "assembly": {
+      "assembly_name": "gear_train_assembly",
+      "mate_strategy": "basic_alignment",
+      "driver_to_idler_center_distance_mm": 75.0,
+      "idler_to_output_center_distance_mm": 90.0
+    }
+  },
+  "mate_plan": {
+    "schema_version": "cad_mate_plan_v1",
+    "mechanism_type": "gear_train",
+    "plan_name": "gear_train_basic_alignment_plan",
+    "execution_mode": "gear_train_plane_alignment_with_save_reopen_repair",
+    "kinematic_scope": "review_layout_only",
+    "planned_mate_count": 2,
+    "critical_mates": [
+      {
+        "id": "driver_to_idler_top_plane",
+        "type": "plane_anchor",
+        "entities": [
+          "Top Plane@driver_gear",
+          "Top Plane@idler_gear"
+        ]
+      },
+      {
+        "id": "idler_to_output_top_plane",
+        "type": "plane_anchor",
+        "entities": [
+          "Top Plane@idler_gear",
+          "Top Plane@output_gear"
+        ]
+      }
+    ],
+    "optional_mates": [],
+    "notes": [
+      "Current native gear family uses placeholder cylindrical gears and layout-oriented mates only."
+    ]
+  },
+  "mate_plan_summary": {
+    "schema_version": "cad_mate_plan_v1",
+    "plan_name": "gear_train_basic_alignment_plan",
+    "mechanism_type": "gear_train",
+    "execution_mode": "gear_train_plane_alignment_with_save_reopen_repair",
+    "kinematic_scope": "review_layout_only",
+    "planned_mate_count": 2,
+    "critical_mate_ids": [
+      "driver_to_idler_top_plane",
+      "idler_to_output_top_plane"
+    ],
+    "optional_mate_ids": []
+  }
+}

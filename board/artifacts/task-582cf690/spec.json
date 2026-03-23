@@ -1,0 +1,17 @@
+{
+  "task_id": "task-582cf690",
+  "title": "QA demo bracket",
+  "user_goal": "Create a mounting bracket with two holes",
+  "inferred_design_type": "mounting_bracket",
+  "required_inputs": [
+    "overall dimensions",
+    "hole positions",
+    "material"
+  ],
+  "missing_inputs": [],
+  "assumptions": [
+    "Planner generated a minimal local-first spec for milestone 0.2.",
+    "required_inputs were inferred from the task goal because none were supplied.",
+    "Inferred design type: mounting_bracket."
+  ]
+}

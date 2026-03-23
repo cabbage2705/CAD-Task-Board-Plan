@@ -1,0 +1,13 @@
+{
+  "task_id": "task-8d067095",
+  "modeling_backend": "local_mock_executor_interface",
+  "design_type": "mounting_bracket",
+  "source_spec": "spec.json",
+  "source_check_report": "check_report.json",
+  "generated_at": "2026-03-21T08:56:47.752283+00:00",
+  "deliverables": [
+    "concept_model",
+    "parameter_table",
+    "manufacturing_stub"
+  ]
+}

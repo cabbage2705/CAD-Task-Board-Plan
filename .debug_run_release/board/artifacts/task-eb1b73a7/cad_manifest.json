@@ -1,0 +1,92 @@
+{
+  "runner_name": "fake_cad_runner",
+  "backend_type": "test_backend",
+  "created_at": "2026-01-01T00:00:00+00:00",
+  "status": "SUCCESS",
+  "generated_files": [
+    "main_torsion_shaft.sldprt",
+    "clamp_jaw.sldprt",
+    "torsion_machine_assembly.sldasm"
+  ],
+  "exported_files": [
+    "assembly.step"
+  ],
+  "shaft_file": "main_torsion_shaft.sldprt",
+  "clamp_file": "clamp_jaw.sldprt",
+  "parameters_used": {
+    "shaft": {
+      "part_name": "main_torsion_shaft",
+      "shaft_length_mm": 180.0,
+      "shaft_diameter_mm": 20.0
+    },
+    "clamp_jaw": {
+      "part_name": "clamp_jaw",
+      "jaw_length_mm": 50.0,
+      "jaw_width_mm": 40.0,
+      "jaw_thickness_mm": 20.0,
+      "jaw_hole_diameter_mm": 20.5
+    },
+    "assembly": {
+      "assembly_name": "torsion_machine_assembly",
+      "mate_strategy": "basic_alignment"
+    }
+  },
+  "mate_attempted": true,
+  "mate_succeeded": true,
+  "mate_count": 2,
+  "post_mate_verification_run": true,
+  "floating_components_detected": false,
+  "floating_component_details": [],
+  "underconstrained_component_hints": [],
+  "mate_attempt_summary": {
+    "attempted": 2,
+    "succeeded": 2,
+    "failed": 0
+  },
+  "mate_failure_summary": [],
+  "repair_attempted": false,
+  "repair_succeeded": false,
+  "pdf_export_attempted": false,
+  "pdf_export_succeeded": false,
+  "pdf_files": [],
+  "pdf_export_status": "pdf_export_not_available",
+  "pdf_export_warnings": [
+    {
+      "code": "PDF_EXPORT_NOT_AVAILABLE",
+      "severity": "info",
+      "message": "PDF review export is optional in milestone 1.2 and was not available in the fake CAD runner.",
+      "source": "fake_cad_runner",
+      "related_artifact": "torsion_machine_assembly.sldasm"
+    }
+  ],
+  "pdf_limitations": [
+    "PDF review export is optional in the current policy and was not available in the fake CAD runner."
+  ],
+  "pdf_runtime_notes": [
+    "Fake CAD runner reports PDF export metadata deterministically for tests."
+  ],
+  "post_mate_validation_status": "passed",
+  "release_readiness": "release_ready",
+  "release_blockers": [],
+  "warnings": [
+    {
+      "code": "PDF_EXPORT_NOT_IMPLEMENTED",
+      "severity": "info",
+      "message": "PDF export is not implemented in milestone 1.0; review package currently includes native CAD and STEP only.",
+      "source": "fake_cad_runner",
+      "related_artifact": "torsion_machine_assembly.sldasm"
+    }
+  ],
+  "warning_severity_summary": {
+    "info_count": 1,
+    "warning_count": 0,
+    "blocking_warning_count": 0,
+    "has_blocking_warning": false
+  },
+  "failed_mate_details": [],
+  "floating_component_hints": [],
+  "stdout_log": "runner_stdout.log",
+  "stderr_log": "runner_stderr.log",
+  "assembly_file": "torsion_machine_assembly.sldasm",
+  "assembly_status": "full_basic_mate"
+}
